@@ -115,6 +115,7 @@ function El_Primo_Strong_Air()
 					//EX version
 					if (ex_move_is_activated())
 						{
+						game_sound_play(voiceline().primo.air_strong);
 						camera_shake(1, 10);
 						
 						//Landing hitbox
@@ -131,6 +132,7 @@ function El_Primo_Strong_Air()
 						}
 					else
 						{
+						game_sound_play(voiceline().primo.air_strong);
 						camera_shake(0, 6);
 						
 						//Landing hitbox

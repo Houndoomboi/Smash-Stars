@@ -50,7 +50,7 @@ function El_Primo_Air_Special()
 					{
 					custom_attack_struct.scalar_uspec_tap = false;
 					
-					game_sound_play(snd_hit_wind);
+					game_sound_play(voiceline().primo.air_special);
 					
 					speed_set(6 * facing, -16, false, false);
 					
@@ -76,7 +76,7 @@ function El_Primo_Air_Special()
 					{
 					custom_attack_struct.scalar_uspec_tap = true;
 					
-					game_sound_play(snd_hit_wind);
+					game_sound_play(voiceline().primo.air_special);
 					
 					speed_set(4 * facing, -10, false, false);
 					
@@ -98,7 +98,7 @@ function El_Primo_Air_Special()
 					{
 					custom_attack_struct.scalar_uspec_tap = false;
 					
-					game_sound_play(snd_hit_wind);
+					game_sound_play(voiceline().primo.air_special);
 					
 					speed_set(4 * facing, -15, false, false);
 					

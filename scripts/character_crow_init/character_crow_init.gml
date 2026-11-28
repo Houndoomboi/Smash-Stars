@@ -213,11 +213,11 @@ function character_crow_init()
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, CrowVoicelines, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, voiceline().crow.hurt, CALLBACK_TYPE.permanent);
 		
-		knockout_voice1 = Crow_Clipped
+		knockout_voice1 = voiceline().crow.knockout[0];
 		
-		knockout_voice2 = Crow_Clipped
+		knockout_voice2 = voiceline().crow.knockout[1];
 		
 		}
 

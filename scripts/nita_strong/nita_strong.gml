@@ -28,7 +28,7 @@ function nita_strong()
 			//Charging
 			case 0:
 				{
-				
+				game_sound_play(voiceline().nita.ground_strong);
 				if (attack_frame == 0)
 					{
 						custom_attack_struct.draw_frame = 1;
@@ -58,7 +58,7 @@ function nita_strong()
 					var _hitbox = hitbox_create_melee(72, 5, 0.9, 0.7, 14, 8.2, 0.8, 10, 50, 8, SHAPE.rotation, 0);
 					_hitbox.hit_vfx_style = HIT_VFX.normal_strong;
 					hitbox_sprite_angle_set(_hitbox, 50);
-					_hitbox.hit_sfx = Nita_Strong;
+					//_hitbox.hit_sfx = voiceline().nita.ground_strong;
 					_hitbox.shieldstun_scaling = 0.1;
 					_hitbox.hitstun_scaling = 0.5;
 					}

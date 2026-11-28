@@ -34,7 +34,7 @@ function poco_capo_to_presto()
 			//Sound
 				if (attack_frame == 30)
 					{
-					game_sound_play(Serenade)
+					game_sound_play(voiceline().poco.change)
 					}
 					
 				//Taunt canceling

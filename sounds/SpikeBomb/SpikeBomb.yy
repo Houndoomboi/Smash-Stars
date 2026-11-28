@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"Shelly_KO",
+  "%Name":"SpikeBomb",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,17 +10,17 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.2298867,
+  "duration":1.1804988,
   "exportDir":"",
-  "name":"Shelly_KO",
+  "name":"SpikeBomb",
   "parent":{
     "name":"Voicelines",
-    "path":"folders/Characters/Shelly/Voicelines.yy",
+    "path":"folders/Characters/Spike/Voicelines.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"Shelly_KO.ogg",
-  "volume":0.4,
+  "soundFile":"SpikeBomb.ogg",
+  "volume":0.6,
 }

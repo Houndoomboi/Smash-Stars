@@ -39,7 +39,7 @@ function nita_strongair()
 				if (attack_frame == 0)
 					{
 					anim_frame = 2;
-					game_sound_play(snd_swing1);
+					game_sound_play(voiceline().nita.air_strong);
 					var _hitbox = hitbox_create_melee(0, 0, 1, 0.85, 2, 4, 0.3, 2, -20, 6, SHAPE.square,0);
 					_hitbox.hit_vfx_style = HIT_VFX.normal_weak;
 					attack_frame = 24;

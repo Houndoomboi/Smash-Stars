@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"Primo_Die_2",
+  "%Name":"Primo_ShowGoesOn",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.3462131,
+  "duration":1.5115646,
   "exportDir":"",
-  "name":"Primo_Die_2",
+  "name":"Primo_ShowGoesOn",
   "parent":{
     "name":"Voicelines",
     "path":"folders/Characters/El Primo/Voicelines.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"Primo_Die_2.ogg",
+  "soundFile":"Primo_ShowGoesOn.ogg",
   "volume":0.4,
 }

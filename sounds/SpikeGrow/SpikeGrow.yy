@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"Primo_Die_1",
+  "%Name":"SpikeGrow",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,17 +10,17 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.5115646,
+  "duration":0.5587302,
   "exportDir":"",
-  "name":"Primo_Die_1",
+  "name":"SpikeGrow",
   "parent":{
     "name":"Voicelines",
-    "path":"folders/Characters/El Primo/Voicelines.yy",
+    "path":"folders/Characters/Spike/Voicelines.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"Primo_Die_1.ogg",
-  "volume":0.4,
+  "soundFile":"SpikeGrow.ogg",
+  "volume":0.5,
 }

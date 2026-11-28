@@ -34,7 +34,7 @@ function leon_taunt()
 			//Sound
 				if (attack_frame == 52)
 					{
-					game_sound_play(prng_choose(1, Leon_Watchthis, Leon_Lead, Leon_hahahaha));
+					game_sound_play(voiceline().leon.taunt);
 					}
 					
 			

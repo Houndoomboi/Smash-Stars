@@ -213,11 +213,11 @@ function character_leon_init()
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, LeonVoicelines_Hurt, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, voiceline().leon.hurt, CALLBACK_TYPE.permanent);
 		
-		knockout_voice1 = Leon_NITA
+		knockout_voice1 = voiceline().leon.knockout[0];
 		
-		knockout_voice2 = Leon_Notfair
+		knockout_voice2 = voiceline().leon.knockout[0];
 		
 		}
 

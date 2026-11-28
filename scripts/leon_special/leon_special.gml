@@ -150,6 +150,7 @@ function leon_special()
 						}
 						
 					//Cooldown
+					game_sound_play(voiceline().leon.ground_special);
 					attack_cooldown_set(180);
 					}
 					

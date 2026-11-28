@@ -34,7 +34,7 @@ function nita_taunt()
 			//Sound
 				if (attack_frame == 52)
 					{
-					game_sound_play(prng_choose(1, Nita_laugh, Nita_Yell));
+					game_sound_play(voiceline().nita.taunt);
 					}
 					
 			

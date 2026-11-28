@@ -213,11 +213,11 @@ function character_nita_init()
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, NitaVoicelines_Hurt, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, voiceline().nita.hurt, CALLBACK_TYPE.permanent);
 		
-		knockout_voice1 = Nita_Perish
+		knockout_voice1 = voiceline().nita.knockout[0];
 		
-		knockout_voice2 = Nita_Perish
+		knockout_voice2 = voiceline().nita.knockout[1];
 		
 		}
 

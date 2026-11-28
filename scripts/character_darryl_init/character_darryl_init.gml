@@ -213,11 +213,11 @@ function character_darryl_init()
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, ColtVoicelines_Hurt, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, voiceline().darryl.hurt, CALLBACK_TYPE.permanent);
 		
-		knockout_voice1 = Darryl_BiscutEatr
+		knockout_voice1 = voiceline().darryl.knockout[0];
 		
-		knockout_voice2 = Darryl_Crabsticks
+		knockout_voice2 = voiceline().darryl.knockout[1];
 		
 		}
 

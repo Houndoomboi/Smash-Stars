@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"Voicelines_KO",
+  "%Name":"voiceline_bank",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Voicelines_KO",
+  "name":"voiceline_bank",
   "parent":{
-    "name":"Shelly",
-    "path":"folders/Characters/Shelly.yy",
+    "name":"Characters",
+    "path":"folders/Characters.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

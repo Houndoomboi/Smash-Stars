@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"Mommy",
+  "%Name":"SpikeVoiceline1",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,17 +10,17 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.2811792,
+  "duration":7.4328346,
   "exportDir":"",
-  "name":"Mommy",
+  "name":"SpikeVoiceline1",
   "parent":{
     "name":"Voicelines",
-    "path":"folders/Characters/Colt/Voicelines.yy",
+    "path":"folders/Characters/Spike/Voicelines.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"Mommy.ogg",
-  "volume":0.4,
+  "soundFile":"SpikeVoiceline1.wav",
+  "volume":1.0,
 }

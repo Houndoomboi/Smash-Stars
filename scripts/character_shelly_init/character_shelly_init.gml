@@ -211,12 +211,12 @@ function character_shelly_init()
 		draw_script = -1;
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
-        draw_script = -1;
-		callback_add(callback_hurt, Voicelines_Hurt, CALLBACK_TYPE.permanent);
+        draw_script = -1;		
+		callback_add(callback_hurt, voiceline().shelly.hurt, CALLBACK_TYPE.permanent);
 		
-		knockout_voice1 = ShellyDie_1
+		knockout_voice1 = voiceline().shelly.knockout[0];
 		
-		knockout_voice2 = ShellyDie_2
+		knockout_voice2 = voiceline().shelly.knockout[1];
 		
 		}
 		

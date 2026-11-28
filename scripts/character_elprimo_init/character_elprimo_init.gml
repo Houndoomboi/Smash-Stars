@@ -213,11 +213,11 @@ function character_elprimo_init()
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, PrimoVoicelines, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, voiceline().primo.hurt, CALLBACK_TYPE.permanent);
 		
-		knockout_voice1 = Primo_Adios
+		knockout_voice1 = voiceline().primo.knockout[0];
 		
-		knockout_voice2 = Primo_Adios_2
+		knockout_voice2 = voiceline().primo.knockout[1];
 		
 		}
 

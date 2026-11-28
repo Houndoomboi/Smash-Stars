@@ -212,9 +212,14 @@ function character_sirius_init()
 		draw_script = -1;
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		callback_add(callback_passive, sirius_passive, CALLBACK_TYPE.permanent);
-		knockout_voice1 = snd_hit_explosion
 		
-		knockout_voice2 = snd_hit_explosion
+		draw_script = -1;
+		callback_add(callback_hurt, voiceline().sirius.hurt, CALLBACK_TYPE.permanent);
+		
+		
+		knockout_voice1 = voiceline().sirius.knockout[0];
+		
+		knockout_voice2 = voiceline().sirius.knockout[1];
 		}
 
 	//States

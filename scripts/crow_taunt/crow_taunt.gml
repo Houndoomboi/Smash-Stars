@@ -34,7 +34,7 @@ function crow_taunt()
 				//Sound
 				if (attack_frame == 52)
 					{
-					game_sound_play(prng_choose(1, TalkisCheapVFX, BossofBossesVFX));
+					game_sound_play(voiceline().crow.taunt);
 					}
 			
 				//Taunt canceling

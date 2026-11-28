@@ -54,7 +54,7 @@ function crow_groundstrong()
 					anim_frame = 4;
 					attack_phase++;
 					attack_frame = 8;
-					game_sound_play(Crow_GroundStrongSFX)
+					game_sound_play(voiceline().crow.ground_strong)
 					var _hitbox = hitbox_create_melee(0, 0, 0.5, 1.5, 5, 8, 0.5, 23, 80, 12, SHAPE.square, 0);
 					_hitbox.hit_vfx_style = HIT_VFX.normal_medium;
 					_hitbox.hit_sfx = snd_hit_strongfist;

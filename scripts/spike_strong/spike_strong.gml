@@ -41,12 +41,14 @@ function spike_strong()
 			case 1:
 				{
 				if (attack_frame == 4)
+					
 					custom_attack_struct.draw_frame = 2;	
 				if (attack_frame == 0)
 					{
 					custom_attack_struct.draw_frame = 3;
 					attack_phase++;
 					attack_frame = 8;
+					game_sound_play(voiceline().spike.ground_strong);
 					var _hitbox = hitbox_create_melee(112, 0, 0.9, 0.6, 14, 8, 0.5, 10, 50, 8, SHAPE.rotation, 0);
 					_hitbox.hit_vfx_style = HIT_VFX.normal_strong;
 					hitbox_sprite_angle_set(_hitbox, 50);

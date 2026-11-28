@@ -213,11 +213,11 @@ function character_poco_capo_init()
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, ColtVoicelines_Hurt, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, voiceline().poco.hurt, CALLBACK_TYPE.permanent);
 		
-		knockout_voice1 = Bone2Pick
+		knockout_voice1 = voiceline().poco.knockout[0];
 		
-		knockout_voice2 = BrokenGuitar
+		knockout_voice2 = voiceline().poco.knockout[1];
 		
 		}
 
