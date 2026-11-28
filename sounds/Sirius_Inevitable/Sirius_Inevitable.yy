@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Sirius_Inevitable",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":3.4637642,
+  "exportDir":"",
+  "name":"Sirius_Inevitable",
+  "parent":{
+    "name":"Voicelines",
+    "path":"folders/Characters/Sirius/Voicelines.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Sirius_Inevitable.mp3",
+  "volume":1.0,
+}

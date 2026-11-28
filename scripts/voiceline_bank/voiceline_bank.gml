@@ -69,21 +69,26 @@ function voiceline() {
 		},
 		
 		darryl: {
-			hurt: function(){game_sound_play(r([Leon_Hurt_1, Leon_Hurt_2, Leon_Hurt_3]))},
+			hurt: function(){game_sound_play(r([Darryl_BlastYe, snd_hit_strongfist, snd_hit_strong2]))},
 			knockout: [Darryl_BiscutEatr,Darryl_Crabsticks],
-			taunt: r([Leon_Watchthis, Leon_Lead, Leon_hahahaha]),
+			taunt: r([Darryl_Whistle1, Darryl_Whistle2, Darryl_Whistle3]),
+			ground_special: r([Darryl_Roll1, Darryl_Roll3, Darryl_Roll5]),
+			air_special: r([Darryl_Roll2, Darryl_Roll4, Darryl_Roll6]),
 		},
 		
 		poco: {
-			hurt: function(){game_sound_play(r([Leon_Hurt_1, Leon_Hurt_2, Leon_Hurt_3]))},
+			hurt: function(){game_sound_play(r([Poco_NotCool, Poco_Woah, snd_hit_strong2]))},
 			knockout: [Bone2Pick,BrokenGuitar],
 			change: Serenade,
+			ground_strong: Poco_MusicalMayhem,
+			air_special_capo: r([Poco_SweetSounds,snd_hit_wind]),
+			air_special_presto: r([Poco_PowerCord,snd_hit_wind]),
 		},
 		
 		sirius: {
-			hurt: function(){game_sound_play(r([Leon_Hurt_1, Leon_Hurt_2, Leon_Hurt_3]))},
-			knockout: [Darryl_BiscutEatr,Darryl_Crabsticks],
-			taunt: r([Leon_Watchthis, Leon_Lead, Leon_hahahaha]),
+			hurt: function(){game_sound_play(r([Sirius_NotYourAct, Sirius_PayForThat, snd_hit_strong2, snd_hit_strong2, snd_hit_strong2]))},
+			knockout: [Sirius_Inevitable,Sirius_Mortal],
+			taunt: r([Sirius_BossBattle, Sirius_Baby]),
 		},
 		
 		

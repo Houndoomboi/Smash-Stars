@@ -33,7 +33,7 @@ function poco_presto_airspecial()
 					anim_frame = 3;
 					attack_phase++;
 					attack_frame = 3;
-					game_sound_play(snd_swing0);
+					game_sound_play(voiceline().poco.air_special_presto);
 					speed_set(0 * facing, -14, false, false)
 					var _hitbox = hitbox_create_melee(0, 0, 2, 2, 11, 7, 0.8, 23, 40, 8, SHAPE.square, 0);
 					_hitbox.hit_vfx_style = HIT_VFX.normal_medium;

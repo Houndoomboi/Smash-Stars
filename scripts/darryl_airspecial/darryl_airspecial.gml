@@ -1,4 +1,4 @@
-function bowser_uspec()
+function darryl_airspecial()
 	{
 	//Neutral Special
 	/*
@@ -18,13 +18,13 @@ function bowser_uspec()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_bowser_uspec;
+				anim_sprite = spr_darryl_air_special;
 				anim_frame = 0;
 				anim_speed = 0;
 			
 				landing_lag = 25;
 				
-				game_sound_play(snd_hit_wind);
+				game_sound_play(voiceline().darryl.air_special);
 				
 				if (on_ground())
 					{
@@ -104,7 +104,7 @@ function bowser_uspec()
 						else
 							{
 							//Aerial version
-							var _hitbox = hitbox_create_magnetbox(0, 5, 1, 1, 1, 2, hsp * 4 * facing, (vsp * 4) - 2, 10, 3, SHAPE.circle, 1);
+							var _hitbox = hitbox_create_magnetbox(0, 5, 0.8, 0.5, 1, 2, hsp * 4 * facing, (vsp * 4) - 2, 10, 3, SHAPE.circle, 1);
 							_hitbox.hit_vfx_style = HIT_VFX.slash_weak;
 							_hitbox.shieldstun_scaling = 0;
 							attack_phase = 1;
@@ -116,7 +116,7 @@ function bowser_uspec()
 					//Grounded
 					else
 						{
-						var _hitbox = hitbox_create_magnetbox(0, 5, 1, 1, 1, 2, hsp * 4 * facing, (vsp * 4) - 2, 10, 3, SHAPE.circle, 1);
+						var _hitbox = hitbox_create_magnetbox(0, 5, 0.8, 0.5, 1, 2, hsp * 4 * facing, (vsp * 4) - 2, 10, 3, SHAPE.circle, 1);
 						_hitbox.hit_vfx_style = HIT_VFX.slash_weak;
 						_hitbox.shieldstun_scaling = 0;
 						attack_phase = 3;
@@ -152,7 +152,7 @@ function bowser_uspec()
 					{	
 					hitbox_group_reset(1);
 				
-					var _hitbox = hitbox_create_magnetbox(0, 5, 1, 1, 1, 2, hsp * 4 * facing, (vsp * 4) - 2, 10, 3, SHAPE.circle, 1);
+					var _hitbox = hitbox_create_magnetbox(0, 5, 0.8, 0.5, 1, 2, hsp * 4 * facing, (vsp * 4) - 2, 10, 3, SHAPE.circle, 1);
 					_hitbox.hit_vfx_style = HIT_VFX.slash_weak;
 					_hitbox.shieldstun_scaling = 0;
 					}
@@ -255,7 +255,7 @@ function bowser_uspec()
 					anim_frame = 8;
 					
 					//Final hit
-					var _hitbox = hitbox_create_melee(0, 5, 0.8, 0.6, 6, 12, 0.5, 12, 55, 3, SHAPE.circle, 2);
+					var _hitbox = hitbox_create_melee(0, 5, 0.8, 0.6, 6, 8, 0.5, 12, 55, 3, SHAPE.circle, 2);
 					_hitbox.hit_vfx_style = HIT_VFX.slash_medium;
 					_hitbox.hit_sfx = snd_hit_strongfist;
 					_hitbox.shieldstun_scaling = 0.1;

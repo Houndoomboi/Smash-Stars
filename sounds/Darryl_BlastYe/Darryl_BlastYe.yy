@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Darryl_BlastYe",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.058322,
+  "exportDir":"",
+  "name":"Darryl_BlastYe",
+  "parent":{
+    "name":"Voicelines",
+    "path":"folders/Characters/Darryl/Voicelines.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Darryl_BlastYe.ogg",
+  "volume":0.5,
+}

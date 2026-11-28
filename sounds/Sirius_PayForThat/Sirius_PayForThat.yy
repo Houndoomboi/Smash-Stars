@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Sirius_PayForThat",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.2374377,
+  "exportDir":"",
+  "name":"Sirius_PayForThat",
+  "parent":{
+    "name":"Voicelines",
+    "path":"folders/Characters/Sirius/Voicelines.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Sirius_PayForThat.mp3",
+  "volume":1.0,
+}

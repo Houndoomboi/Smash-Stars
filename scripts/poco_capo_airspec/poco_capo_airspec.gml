@@ -24,7 +24,7 @@ function poco_capo_airspec()
 			
 				landing_lag = 25;
 				
-				game_sound_play(snd_hit_wind);
+				game_sound_play(voiceline().poco.air_special_capo);
 				
 				if (on_ground())
 					{

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Sirius_Baby",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":4.9402266,
+  "exportDir":"",
+  "name":"Sirius_Baby",
+  "parent":{
+    "name":"Voicelines",
+    "path":"folders/Characters/Sirius/Voicelines.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Sirius_Baby.mp3",
+  "volume":1.0,
+}

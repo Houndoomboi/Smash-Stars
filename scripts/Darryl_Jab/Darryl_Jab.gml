@@ -45,7 +45,7 @@ function Darryl_Jab()
 					var _hitbox = hitbox_create_melee(40, 8, 0.7, 0.5, 2, 4, 0, 2, 75, 4, SHAPE.square, 0);
 					_hitbox.knockback_state = PLAYER_STATE.flinch;
 					_hitbox.can_be_parried = false;
-					game_sound_play(prng_choose(1,Fist_Vfx, snd_hit_wind));
+					game_sound_play(prng_choose(1, snd_hit_strongfist, snd_hit_wind));
 					_hitbox.custom_hitstun = 13;
 					_hitbox.can_lock = true;
 					}

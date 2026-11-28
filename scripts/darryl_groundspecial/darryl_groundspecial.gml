@@ -239,6 +239,7 @@ function darryl_groundspecial()
 						//Effects
 						var _vfx = vfx_create(spr_dust_dash_medium, 1, 0, 34, x, (bbox_bottom - 1) - 1, 2, 0, "VFX_Layer_Below");
 						_vfx.vfx_xscale = 2 * facing;
+						game_sound_play(voiceline().darryl.ground_special);
 						game_sound_play(snd_dash);
 						}
 					}
