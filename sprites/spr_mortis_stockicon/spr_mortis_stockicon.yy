@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_mortis_stockicon",
   "bboxMode":0,
-  "bbox_bottom":18,
+  "bbox_bottom":19,
   "bbox_left":1,
   "bbox_right":19,
   "bbox_top":0,
