@@ -26,7 +26,7 @@ if (_c.lifetime <= 0)
 //VFX
 if (_c.lifetime % 4 == 0)
 	{
-	var _vfx = vfx_create(spr_fx_fire, 1, 0, 10, x, y + 32, 2, 270 + prng_number(1, 10, -10));
+	var _vfx = vfx_create(spr_cactus_burst, 1, 0, 10, x, y + 32, 2, 270 + prng_number(1, 10, -10));
 	_vfx.vfx_yscale = prng_choose(1, -2, 2);
 	}
 /* Copyright 2025 Springroll Games / Yosi */

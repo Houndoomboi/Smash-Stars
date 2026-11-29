@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_fx_fire",
-    "path":"sprites/spr_fx_fire/spr_fx_fire.yy",
+    "name":"spr_cactus_burst",
+    "path":"sprites/spr_cactus_burst/spr_cactus_burst.yy",
   },
   "spriteMaskId":null,
   "visible":true,
