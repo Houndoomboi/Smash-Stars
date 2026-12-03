@@ -13,10 +13,10 @@ switch (_character) {
 	case 5: winImage = spr_nita_arcadeWin; break; //nita
 	case 6: winImage = spr_mortis_arcadeWin; break; //mortis
 	case 7: winImage = spr_poco_arcadeWin; break; //poco
-	case 8: winImage = spr_darryl_portrait; break; //darryl
+	case 8: winImage = spr_darryl_arcadeWin; break; //darryl
 	case 9: winImage = spr_leon_arcadeWin; break; //leon
 	//case 10 is Poco P
-	case 11: winImage = spr_sirius_portrait; break; //sirius 
+	case 11: winImage = spr_sirius_arcadeWin; break; //sirius 
 	default: winImage = spr_extras; break;
 }
 

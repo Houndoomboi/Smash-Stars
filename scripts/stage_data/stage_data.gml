@@ -92,7 +92,7 @@ function stage_data_get_all()
 			"Bizarre Circus",
 			stage_bizarre_circus_init,
 			rm_stage_bizarre_circus,
-			spr_stage_giftshop_icon,
+			spr_stage_bizzare_circus_icon,
 			["texture_stage_factory"],
 			0
 			),

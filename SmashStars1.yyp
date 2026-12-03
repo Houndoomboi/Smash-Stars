@@ -311,7 +311,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"SmashStars1",
   "resources":[
@@ -2311,6 +2311,7 @@
     {"id":{"name":"spr_damage_font_small_pixel","path":"sprites/spr_damage_font_small_pixel/spr_damage_font_small_pixel.yy",},},
     {"id":{"name":"spr_damage_font_small","path":"sprites/spr_damage_font_small/spr_damage_font_small.yy",},},
     {"id":{"name":"spr_darryl_air_special","path":"sprites/spr_darryl_air_special/spr_darryl_air_special.yy",},},
+    {"id":{"name":"spr_darryl_arcadeWin","path":"sprites/spr_darryl_arcadeWin/spr_darryl_arcadeWin.yy",},},
     {"id":{"name":"spr_darryl_crouch_loop","path":"sprites/spr_darryl_crouch_loop/spr_darryl_crouch_loop.yy",},},
     {"id":{"name":"spr_darryl_crouch","path":"sprites/spr_darryl_crouch/spr_darryl_crouch.yy",},},
     {"id":{"name":"spr_darryl_css_icon","path":"sprites/spr_darryl_css_icon/spr_darryl_css_icon.yy",},},
@@ -2991,6 +2992,7 @@
     {"id":{"name":"spr_sidebar_replays","path":"sprites/spr_sidebar_replays/spr_sidebar_replays.yy",},},
     {"id":{"name":"spr_sirius_airdodge","path":"sprites/spr_sirius_airdodge/spr_sirius_airdodge.yy",},},
     {"id":{"name":"spr_sirius_airspecial","path":"sprites/spr_sirius_airspecial/spr_sirius_airspecial.yy",},},
+    {"id":{"name":"spr_sirius_arcadeWin","path":"sprites/spr_sirius_arcadeWin/spr_sirius_arcadeWin.yy",},},
     {"id":{"name":"spr_sirius_bury","path":"sprites/spr_sirius_bury/spr_sirius_bury.yy",},},
     {"id":{"name":"spr_sirius_crouch_loop","path":"sprites/spr_sirius_crouch_loop/spr_sirius_crouch_loop.yy",},},
     {"id":{"name":"spr_sirius_crouch","path":"sprites/spr_sirius_crouch/spr_sirius_crouch.yy",},},
@@ -3093,6 +3095,7 @@
     {"id":{"name":"spr_stage_biosphere3","path":"sprites/spr_stage_biosphere3/spr_stage_biosphere3.yy",},},
     {"id":{"name":"spr_stage_biosphere4","path":"sprites/spr_stage_biosphere4/spr_stage_biosphere4.yy",},},
     {"id":{"name":"spr_stage_biosphere5","path":"sprites/spr_stage_biosphere5/spr_stage_biosphere5.yy",},},
+    {"id":{"name":"spr_stage_bizzare_circus_icon","path":"sprites/spr_stage_bizzare_circus_icon/spr_stage_bizzare_circus_icon.yy",},},
     {"id":{"name":"spr_stage_campground_autumn0","path":"sprites/spr_stage_campground_autumn0/spr_stage_campground_autumn0.yy",},},
     {"id":{"name":"spr_stage_campground_autumn1","path":"sprites/spr_stage_campground_autumn1/spr_stage_campground_autumn1.yy",},},
     {"id":{"name":"spr_stage_campground_day0","path":"sprites/spr_stage_campground_day0/spr_stage_campground_day0.yy",},},

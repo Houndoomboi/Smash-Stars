@@ -23,7 +23,7 @@
   ],
   "name":"spr_stage_darrylship_icon",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Darryl's ship",
     "path":"folders/Stages/Adventure Land/Darryl's ship.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":100,
-    "yorigin":100,
+    "yorigin":110,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

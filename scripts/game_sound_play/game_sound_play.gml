@@ -17,6 +17,11 @@ function game_sound_play()
 	var _snd = argument[0];
 	var _x = argument_count > 1 ? argument[1] : x;
 	
+	if (audio_is_playing(_snd)) {
+		show_debug_message("CANCELLED! !!  ! !");
+		return;	
+	}
+	
 	//In Online matches, or if the GGMR session is in local mode, sounds cannot be replayed as fast to avoid duplicated sounds
 	if (game_is_online() || instance_number(obj_ggmr_session) > 0)
 		{

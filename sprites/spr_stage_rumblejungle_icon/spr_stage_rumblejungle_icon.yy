@@ -23,7 +23,7 @@
   ],
   "name":"spr_stage_rumblejungle_icon",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Rumble Jungle",
     "path":"folders/Stages/Adventure Land/Rumble Jungle.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":100,
-    "yorigin":100,
+    "yorigin":110,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

@@ -23,7 +23,7 @@
   ],
   "name":"spr_stage_ranch_icon",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Ranger Ranch",
     "path":"folders/Stages/Frontier World/Ranger Ranch.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":100,
-    "yorigin":100,
+    "yorigin":110,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

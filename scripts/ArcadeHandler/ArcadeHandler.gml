@@ -1,5 +1,5 @@
 function ArcadeHandler(){
-	stageArray = [rm_stage_giftshop,rm_stage_diner,rm_darrylship,rm_primoring,rm_gemmine,rm_mortuary,
+	stageArray = [rm_stage_giftshop,rm_darrylship,rm_primoring,rm_gemmine,rm_mortuary,
 	rm_stage_ranger_ranch,rm_rumblejungle,rm_stage_loveswamp];
 	charArray = ["Shelly","Colt","Spike","Crow","Darryl","El Primo","Leon","Mortis","Nita",
 	"Poco"]
@@ -52,7 +52,7 @@ function ArcadeHandler(){
 		if (global.arcadeStocks == global.originalStocks 
 		&& array_length(global.arcadePlayedStages) == 9) {
 			addRandomCPU("Sirius");
-			nextRoom(rm_stage_ranger_ranch);
+			nextRoom(rm_stage_bizarre_circus);
 		}
 		else {
 			global.ffaChars = [];
@@ -112,8 +112,8 @@ function nextStage(stageArray,stageNum) {
 		return rm_stage_target;
 	}
 	if (array_contains([8],stageNum)) {
-		array_push(global.arcadePlayedStages,rm_stage_ranger_ranch);
-		return rm_stage_ranger_ranch;
+		array_push(global.arcadePlayedStages,rm_stage_bizarre_circus);
+		return rm_stage_bizarre_circus;
 	}
 	
 	shuffled = array_shuffle(stageArray);

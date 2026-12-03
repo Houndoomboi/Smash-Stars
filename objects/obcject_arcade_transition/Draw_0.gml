@@ -5,25 +5,25 @@ var _stageName = stage_data_get(chosenStage, STAGE_DATA.name);
 var _nameArray, goalString;
 
 if (stageNum == 4) {
-	draw_sprite_ext(spr_target, 0, 0, 0, 1, 1, 0, c_white, 1);
+	draw_sprite_ext(spr_target, 0, -25, -40, 1, 1, 0, c_white, 1);
 	_nameArray = ["You"];
 	goalString = "Break All the Targets!";
 } else if (stageNum == 5) {
-	draw_sprite_ext(_stage, 0, 113, 74, 1, 1, 0, c_white, 1);
 	_nameArray = ["You","G. Random","Rival","Rival"];
 	goalString = "2v2";
 } else if (stageNum == 8) {
-	draw_sprite_ext(_stage, 0, 113, 74, 1, 1, 0, c_white, 1);
 	_nameArray = ["You","Rival","Rival","Rival","Rival","Rival"];
 	goalString = "Free For All!";
 } else if (stageNum == 9) {
-	draw_sprite_ext(spr_stage_ranch_icon, 0, 113, 74, 1, 1, 0, c_white, 1);
 	_nameArray = ["You","The Darkest Starr"];
 	goalString = "Defeat Sirius!";
 } else {
-	draw_sprite_ext(_stage, 0, 113, 74, 1, 1, 0, c_white, 1);
 	_nameArray = ["You","Rival"];
 	goalString = "1v1";
+}
+
+if (stageNum != 4) {
+	draw_sprite_ext(_stage, 0, 80, 65, 1, 1, 0, c_white, 1);	
 }
 
 var livesString = string(global.arcadeStocks) + " / " + string(global.originalStocks);
@@ -31,13 +31,13 @@ var stagesString = "Stage " + string(stageNum) + " / 8";
 
 //other text
 draw_set_font(fnt_main_menu);
-draw_set_color(c_black);
+draw_set_color(c_green);
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
 
-draw_text(230, 4, "Next Stage:");
-draw_text(230, 44, _stageName);
-draw_text(230, 84, goalString);
+draw_text(160, 4, "Next Stage:");
+draw_text(160, 44, _stageName);
+draw_text(160, 84, goalString);
 
 draw_text(screen_width - 205, 4, "Lives left:");
 draw_text(screen_width - 80, 44, livesString);
@@ -52,9 +52,9 @@ draw_set_color(c_white);
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
 
-draw_text(235, 0, "Next Stage:");
-draw_text(235, 40, _stageName);
-draw_text(235, 80, goalString);
+draw_text(165, 0, "Next Stage:");
+draw_text(165, 40, _stageName);
+draw_text(165, 80, goalString);
 
 draw_text(screen_width - 200, 0, "Lives left:");
 draw_text(screen_width - 75, 40, livesString);
