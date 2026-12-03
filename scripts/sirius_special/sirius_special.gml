@@ -45,7 +45,7 @@ function sirius_special()
 					attack_phase++;
 					attack_frame = 15;
 					hitbox_create_detectbox(32, 0, 0.6, 0.6, 15, SHAPE.square, 0);
-					speed_set(10 * facing, 0, false, false);
+					speed_set(0 * facing, 0, false, false);
 					}
 				break;
 				}
@@ -72,7 +72,7 @@ function sirius_special()
 					{
 					attack_phase++;
 					attack_frame = 25;
-					speed_set(8 * facing, 0, false, false);
+					speed_set(0 * facing, 0, false, false);
 					}
 				break;
 				}
@@ -152,7 +152,7 @@ function sirius_special()
 								{
 								player_move_to_front();
 								}
-							speed_set(2 * facing, -10, false, false);
+							speed_set(0 * facing, -10, false, false);
 							}
 						
 						//Change target to face the player
