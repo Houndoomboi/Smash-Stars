@@ -18,8 +18,10 @@ function game_sound_play()
 	var _x = argument_count > 1 ? argument[1] : x;
 	
 	if (audio_is_playing(_snd)) {
-		show_debug_message("CANCELLED! !!  ! !");
-		return;	
+		if(array_contains(tag_get_asset_ids("Voiceline", asset_sound),_snd)) {
+			show_debug_message("CANCELED: " + string(_snd));
+			return;	
+		}
 	}
 	
 	//In Online matches, or if the GGMR session is in local mode, sounds cannot be replayed as fast to avoid duplicated sounds

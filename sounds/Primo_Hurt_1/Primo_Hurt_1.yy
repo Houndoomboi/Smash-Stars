@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"Primo_Hurt_1.ogg",
+  "tags":[
+    "Voiceline",
+  ],
   "volume":0.4,
 }

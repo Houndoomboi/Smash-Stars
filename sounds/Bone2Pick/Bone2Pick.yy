@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"Bone2Pick.ogg",
+  "tags":[
+    "Voiceline",
+  ],
   "volume":0.4,
 }

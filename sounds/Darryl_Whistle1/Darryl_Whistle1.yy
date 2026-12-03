@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"Darryl_Whistle1.ogg",
+  "tags":[
+    "Voiceline",
+  ],
   "volume":1.0,
 }

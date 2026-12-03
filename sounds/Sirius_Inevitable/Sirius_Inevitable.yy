@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"Sirius_Inevitable.mp3",
+  "tags":[
+    "Voiceline",
+  ],
   "volume":0.5,
 }

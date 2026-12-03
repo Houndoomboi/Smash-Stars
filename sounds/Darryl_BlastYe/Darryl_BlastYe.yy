@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"Darryl_BlastYe.ogg",
+  "tags":[
+    "Voiceline",
+  ],
   "volume":0.5,
 }

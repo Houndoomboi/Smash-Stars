@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"Leon_hahahaha.ogg",
+  "tags":[
+    "Voiceline",
+  ],
   "volume":0.4,
 }
