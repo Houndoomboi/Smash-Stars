@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"sirius_special",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"sirius_special",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Characters/Sirius/Attacks/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
