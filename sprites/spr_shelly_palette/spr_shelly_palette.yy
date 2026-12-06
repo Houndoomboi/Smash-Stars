@@ -90,8 +90,8 @@
   ],
   "swfPrecision":2.525,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_shelly",
+    "path":"texturegroups/texture_character_shelly",
   },
   "type":0,
   "VTile":false,

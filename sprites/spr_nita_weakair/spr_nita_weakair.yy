@@ -101,8 +101,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_nita",
+    "path":"texturegroups/texture_character_nita",
   },
   "type":0,
   "VTile":false,

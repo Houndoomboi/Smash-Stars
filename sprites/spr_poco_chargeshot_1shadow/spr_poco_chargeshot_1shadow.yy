@@ -129,8 +129,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_sirius",
+    "path":"texturegroups/texture_character_sirius",
   },
   "type":0,
   "VTile":false,

@@ -105,8 +105,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_crow",
+    "path":"texturegroups/texture_character_crow",
   },
   "type":0,
   "VTile":false,

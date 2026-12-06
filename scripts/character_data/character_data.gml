@@ -17,7 +17,7 @@ function character_data_get_all()
 			spr_colt_stockicon,
 			spr_colt_portraitplaceholder,
 			song_default_victory,
-			["texture_character_blocky", "texture_character_basic"],
+			["texture_character_colt", "texture_character_basic"],
 			colt_cpu_script,
 			),
 		character_define
@@ -45,7 +45,7 @@ function character_data_get_all()
 			spr_spike_stockicon,
 			spr_spike_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_spike", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 			character_define
@@ -59,7 +59,7 @@ function character_data_get_all()
 			spr_primo_stockicon,
 			spr_elprimo_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_primo", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 			character_define
@@ -73,7 +73,7 @@ function character_data_get_all()
 			spr_crow_stockicon,
 			spr_crow_portraitplaceholder,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_crow", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 			character_define
@@ -87,7 +87,7 @@ function character_data_get_all()
 			spr_nita_stockicon,
 			spr_nita_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_nita", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 			character_define
@@ -101,7 +101,7 @@ function character_data_get_all()
 			spr_mortis_stockicon,
 			spr_mortis_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_mortis", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 			character_define
@@ -115,7 +115,7 @@ function character_data_get_all()
 			spr_poco_stockicon,
 			spr_poco_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_poco", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 			character_define
@@ -129,7 +129,7 @@ function character_data_get_all()
 			spr_darryl_stockicon,
 			spr_darryl_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_darryl", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 			character_define
@@ -143,7 +143,7 @@ function character_data_get_all()
 			spr_leon_stockicon,
 			spr_leon_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_leon", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 			character_define
@@ -157,7 +157,7 @@ function character_data_get_all()
 			spr_poco_stockicon,
 			spr_poco_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_poco", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 		character_define
@@ -171,7 +171,7 @@ function character_data_get_all()
 			spr_sirius_stockicons,
 			spr_sirius_portrait,
 			song_default_victory,
-			["texture_character_shelly", "texture_character_basic"],
+			["texture_character_sirius", "texture_character_basic"],
 			shelly_cpu_script,
 			),
 		character_define

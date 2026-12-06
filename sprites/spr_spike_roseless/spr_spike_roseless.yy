@@ -125,8 +125,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_spike",
+    "path":"texturegroups/texture_character_spike",
   },
   "type":0,
   "VTile":false,

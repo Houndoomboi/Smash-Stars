@@ -145,8 +145,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_darryl",
+    "path":"texturegroups/texture_character_darryl",
   },
   "type":0,
   "VTile":false,

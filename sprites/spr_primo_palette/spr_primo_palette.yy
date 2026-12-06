@@ -90,8 +90,8 @@
   ],
   "swfPrecision":2.525,
   "textureGroupId":{
-    "name":"texture_character_vert",
-    "path":"texturegroups/texture_character_vert",
+    "name":"texture_character_primo",
+    "path":"texturegroups/texture_character_primo",
   },
   "type":0,
   "VTile":false,

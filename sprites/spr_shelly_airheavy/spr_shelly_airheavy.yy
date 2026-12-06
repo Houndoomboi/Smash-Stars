@@ -97,8 +97,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_shelly",
+    "path":"texturegroups/texture_character_shelly",
   },
   "type":0,
   "VTile":false,

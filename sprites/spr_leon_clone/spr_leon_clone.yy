@@ -109,8 +109,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_leon",
+    "path":"texturegroups/texture_character_leon",
   },
   "type":0,
   "VTile":false,
