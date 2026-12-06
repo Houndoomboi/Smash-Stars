@@ -70,10 +70,10 @@ function mortis_groundstrong(){
 						if (charge % 8 == 0)
 							{
 							if (anim_frame == 6)
-								anim_frame = 5;
+								anim_frame = 6;
 							else
 								{
-								anim_frame = 4;
+								anim_frame = 7;
 								
 								//Shine VFX
 								vfx_create(spr_shine_attack, 1, 0, 8, x + prng_number(0, 20, -20), y + prng_number(1, 20, -20), 1, prng_number(0, 360));
@@ -98,7 +98,7 @@ function mortis_groundstrong(){
 					
 				if (attack_frame == 0)
 					{
-					anim_frame = 8;
+					anim_frame = 9;
 					attack_phase = 3;
 					attack_frame = 8;
 					
@@ -148,7 +148,7 @@ function mortis_groundstrong(){
 					
 				if (attack_frame == 0)
 					{
-					anim_frame = 8;
+					anim_frame = 9;
 					attack_phase = 3;
 					attack_frame = 8;
 					
@@ -178,7 +178,7 @@ function mortis_groundstrong(){
 				{
 				if (attack_frame == 7)
 					{
-					anim_frame = 8;
+					anim_frame = 10;
 					
 					//*Chrom
 					var _damage = calculate_smash_damage(10);
@@ -218,15 +218,15 @@ function mortis_groundstrong(){
 				
 				//Animation
 				if (attack_frame == 6)
-					anim_frame = 9;
+					anim_frame = 11;
 				if (attack_frame == 3)
-					anim_frame = 10;
+					anim_frame = 12;
 		
 				if (attack_frame == 0)
 					{
-					anim_frame = 11;
+					anim_frame = 13;
 					attack_phase++;
-					attack_frame = 10;
+					attack_frame = 14;
 					}
 				break;
 				}
@@ -234,13 +234,13 @@ function mortis_groundstrong(){
 				{
 				//Animation
 				if (attack_frame == 10)
-					anim_frame = 12;
-				if (attack_frame == 8)
 					anim_frame = 13;
-				if (attack_frame == 6)
+				if (attack_frame == 8)
 					anim_frame = 14;
+				if (attack_frame == 6)
+					anim_frame = 2;
 				if (attack_frame == 4)
-					anim_frame = 15;
+					anim_frame = 1;
 		
 				if (attack_frame == 0)
 					{

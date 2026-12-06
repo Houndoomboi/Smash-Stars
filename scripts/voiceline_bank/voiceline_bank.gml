@@ -45,7 +45,7 @@ function voiceline() {
 			knockout: [GloomandDoom,HowDareYou],
 			taunt: r([MortisSing, Mortis_Wounded, Mortis_Laugh]),
 			shovel: ShovelSlash,
-			ground_special: Batflock,
+			ground_special: Mortis_Laugh,
 			ground_strong: DashandDestroy,		
 		},
 		

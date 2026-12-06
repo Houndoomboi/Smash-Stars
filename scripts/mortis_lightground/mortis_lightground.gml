@@ -1,96 +1,147 @@
-function mortis_lightground()
-	{
-	//Neutral Aerial
+function mortis_lightground(){
+	//Jab for Mortis
 	/*
-	- Jump cancelable on hit
+	- Press the button multiple times to continue the combo
+	- The first two hits can be canceled into tilts
 	*/
-	//Logic Control Variable
 	var run = true;
 	var _phase = argument_count > 0 ? argument[0] : attack_phase;
 	//Timer
 	attack_frame = max(--attack_frame, 0);
-	//Actions
-	friction_gravity(air_friction, grav, max_fall_speed);
-	fastfall_attack_try();
-	aerial_drift();
-	allow_hitfall();
-	//Cancels
+	friction_gravity(ground_friction, grav, max_fall_speed);
+	//Canceling
 	if (run && cancel_air_check()) then run = false;
-	//Main Phases
+	//Phases
 	if (run)
 		{
 		switch (_phase)
 			{
-			//Initialize
 			case PHASE.start:
 				{
+				//Animation
 				anim_sprite = spr_mortis_groundlight;
+				anim_speed = 0;
 				anim_frame = 0;
-			
-				landing_lag = 8;
-				attack_frame = 8;
+		
+				attack_frame = 6
+				
+				hurtbox_anim_match();
 				return;
 				}
-			//Startup Hit 1
+			//First Jab Startup
 			case 0:
 				{
-				if (attack_frame == 6)
-					anim_frame = 1;
+				//Animation
 				if (attack_frame == 4)
-					anim_frame = 2;
+					anim_frame = 1;
 				if (attack_frame == 2)
-					anim_frame = 3;
+					anim_frame = 1;
+					
 				if (attack_frame == 0)
 					{
-					anim_frame = 4;
-					game_sound_play(voiceline().mortis.shovel);
-					var _hitbox = hitbox_create_melee(40, -8, 1, 1, 2, 4, 0.3, 2, -20, 6, SHAPE.square,0);
-					_hitbox.hit_vfx_style = HIT_VFX.normal_weak;
-					attack_frame = 24;
+					anim_frame = 2;
+			
 					attack_phase++;
+					attack_frame = 6;
+					var _hitbox = hitbox_create_magnetbox(75, 3, 1, 1, 4, 5, -16, 6, 6, 4, SHAPE.square, 0);
+					_hitbox.hit_vfx_style = HIT_VFX.normal_medium;
+					_hitbox.can_be_parried = false;
+					_hitbox.can_lock = true;
 					}
 				break;
 				}
-			//Hit 1 Active
+			//First Jab Active
 			case 1:
 				{
-					if (attack_frame == 21)
-					anim_frame = 5;
-					if (attack_frame == 18){
-					anim_frame = 6;
-					var _hitbox = hitbox_create_melee(40, -8, 1, 1, 2, 4, 0.3, 3, -20, 6, SHAPE.square,1);
-					_hitbox.hit_vfx_style = HIT_VFX.normal_weak;
-					}
-					if(attack_frame == 15)
-						anim_frame = 7;
-			
-					if(attack_frame == 12)
-						anim_frame = 8;
-					if(attack_frame == 9)
-						anim_frame = 9	;
 					
-					if(attack_frame == 6){
-						anim_frame = 10;
-				var _hitbox = hitbox_create_melee(40, -8, 1, 1, 3, 6, 0.8, 5, 80, 6, SHAPE.square,2);
+				if (attack_frame == 0)
+					{
+					anim_frame = 3;
+					attack_phase++;
+					attack_frame = 15;
+					}
+				break;
+				}
+			//First Jab Endlag
+			case 2:
+				{
+				if (attack_frame == 5)
+					anim_frame = 4;
+					
+				//Continue to next jab
+				if (input_pressed(INPUT.attack, 12)) || (attack_connected() && input_held(INPUT.attack))
+					{
+					anim_frame = 5;
+					attack_phase++;
+					attack_frame = 8;
+					}
+				//Auto end
+				else if (attack_frame == 0)
+					{
+					attack_stop(PLAYER_STATE.idle);
+					run = false;
+					}
+				break;
+				}
+			//Second Jab Startup
+			case 3:
+				{
+				//Animation
+				if (attack_frame == 4)
+					anim_frame = 5;
+					
+				if (attack_frame == 2)
+					{
+					anim_frame = 6;
+					attack_phase++;
+					attack_frame = 2
+					speed_set(facing * 6, 0, false, false);
+					game_sound_play(snd_punch1);
+					//Finisher
+					var _hitbox = hitbox_create_melee(75, 4, 1, 1, 5, 8, 0.5, 6, 83, 6, SHAPE.square, 1);
 					_hitbox.hit_vfx_style = HIT_VFX.normal_medium;
+					_hitbox.hit_sfx = snd_hit_strong2;
+					_hitbox.hitstun_scaling = 0.5;
 					}
-					if(attack_frame == 3)
-						anim_frame = 11;
-					if(attack_phase == 0){
-						attack_stop(PLAYER_STATE.idle)
+				break;
+				}
+			//Second Jab Active
+			case 4:
+				{
+				if (attack_frame == 0)
+					anim_frame = 7
+			
+				if (attack_frame == 0)
+					{
+					attack_phase++;
+					attack_frame = 10;
 					}
-
-
+				break;
+				}
+			//Second Jab Endlag
+			case 5:
+				{
+					if (attack_frame = 8)
+						anim_frame = 8
+					if (attack_frame = 6)
+						anim_frame = 9
+			
 				if (attack_frame == 0)
 					{
 					attack_stop(PLAYER_STATE.idle);
+					run = false;
 					}
 				break;
 				}
-
 			}
 		}
 	//Movement
-	move();
+	move_grounded();
+	
+	//Hurtbox
+	if (run)
+		{
+		hurtbox_anim_match();
+		}
 	}
 /* Copyright 2025 Springroll Games / Yosi */
