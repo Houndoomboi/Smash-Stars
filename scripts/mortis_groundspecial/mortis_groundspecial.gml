@@ -25,7 +25,7 @@ function mortis_groundspecial()
 				landing_lag = 25;
 				
 				game_sound_play(snd_hit_wind);
-				game_sound_play(voiceline().Mortis_Laugh);
+				game_sound_play(voiceline().mortis.ground_special);
 				
 				if (on_ground())
 					{
