@@ -87,7 +87,7 @@ function El_Primo_Strong_Air()
 				if (attack_frame % 2 == 0)
 					{
 					anim_frame++;
-					if (anim_frame > 5)
+					if (anim_frame > 4)
 						anim_frame = 4;
 					}
 				
@@ -129,6 +129,7 @@ function El_Primo_Strong_Air()
 						_hitbox.hit_sfx = snd_hit_strongfist;
 						_hitbox.hit_vfx_style = [HIT_VFX.normal_strong, HIT_VFX.emphasis];
 						_hitbox.hit_restriction = HIT_RESTRICTION.grounded_only;
+						_hitbox.knockback_state = PLAYER_STATE.bury;
 						}
 					else
 						{
@@ -139,7 +140,6 @@ function El_Primo_Strong_Air()
 						var _hitbox = hitbox_create_melee(8, 12, 0.6, 0.4, 4, 13, 0.4, 17, 55, 7, SHAPE.square, 1);
 						_hitbox.hit_sfx = snd_hit_strong2;
 						_hitbox.hit_vfx_style = [HIT_VFX.lines, HIT_VFX.normal_strong];
-						_hitbox.knockback_state = PLAYER_STATE.bury;
 						_hitbox.hitstun_scaling = 0.75;
 						_hitbox.shieldstun_scaling = 0.1;
 						_hitbox.custom_shield_damage = 20;
@@ -149,7 +149,6 @@ function El_Primo_Strong_Air()
 						_hitbox.hit_sfx = snd_hit_weak1;
 						_hitbox.hit_vfx_style = HIT_VFX.normal_medium;
 						_hitbox.custom_hitstun = 35;
-						_hitbox.hit_restriction = HIT_RESTRICTION.grounded_only;
 						_hitbox.knockback_state = PLAYER_STATE.bury;
 						_hitbox.shieldstun_scaling = 0;
 						_hitbox.custom_shield_damage = 20;

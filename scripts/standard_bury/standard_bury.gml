@@ -15,7 +15,7 @@ function standard_bury()
 		case PLAYER_STATE_PHASE.start:
 			{
 			//Animation
-			anim_set(my_sprites[$ "Hitstun"]);
+			anim_set(my_sprites[$ "Bury"]);
 			//Invulnerable
 			invulnerability_set(INV.invincible, 0);
 			break;
