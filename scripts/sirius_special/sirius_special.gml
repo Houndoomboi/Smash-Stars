@@ -5,7 +5,9 @@ function sirius_special()
 	var _phase = argument_count > 0 ? argument[0] : attack_phase;
 	
 	
-	
+	if (_phase == PHASE.start && attack_frame == 0) {
+		vfx_create_color(spr_sirius_transform,1,0,20,x,y+10,2.5,0,"VFX_Layer");
+	};
 	
 	
 	switch (copied_char) {
@@ -24,6 +26,7 @@ function sirius_special()
 		case "Nita":
 			nita_groundspecial(_phase,noone); break;
 		case "Poco":
+			//broken
 			poco_capo_counter(_phase); break;
 		case "Poco_P":
 			Poco_Ground_Special(_phase,spr_poco_chargeshot_1shadow); break;
@@ -37,4 +40,6 @@ function sirius_special()
 	
 	
 	}	
+	
+	
 }	
