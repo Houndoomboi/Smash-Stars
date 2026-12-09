@@ -27,7 +27,7 @@ function shelly_special()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_shelly_shot;
+				anim_sprite = argument_count > 1 ? argument[1] : spr_shelly_shot;
 				anim_frame = 0;
 				anim_speed = 0;
 		

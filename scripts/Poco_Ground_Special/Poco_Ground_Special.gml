@@ -30,7 +30,7 @@ function Poco_Ground_Special(){
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_poco_chargeshot;
+				anim_sprite = argument_count > 1 ? argument[1] : spr_poco_chargeshot;
 				anim_frame = 0;
 				anim_speed = 0;
 		

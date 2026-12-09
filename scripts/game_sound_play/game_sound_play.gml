@@ -19,7 +19,6 @@ function game_sound_play()
 	
 	if (audio_is_playing(_snd)) {
 		if(array_contains(tag_get_asset_ids("Voiceline", asset_sound),_snd)) {
-			show_debug_message("CANCELED: " + string(_snd));
 			return;	
 		}
 	}

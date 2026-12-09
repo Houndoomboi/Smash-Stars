@@ -7,6 +7,7 @@ function colt_special()
 	*/
 	var run = true;
 	var _phase = argument_count > 0 ? argument[0] : attack_phase;
+	
 	//Timer
 	attack_frame = max(--attack_frame, 0);
 	//Actions / Cancels
@@ -21,7 +22,7 @@ function colt_special()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_colt_groundspecial;
+				anim_sprite = argument_count > 1 ? argument[1] : spr_colt_groundspecial;
 				anim_frame = 0;
 
 		

@@ -18,7 +18,7 @@ function mortis_groundspecial()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_mortis_groundspecial;
+				anim_sprite = argument_count > 1 ? argument[1] : spr_mortis_groundspecial;
 				anim_frame = 0;
 				anim_speed = 0;
 			

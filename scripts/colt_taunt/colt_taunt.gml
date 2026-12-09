@@ -34,7 +34,7 @@ function colt_taunt()
 			//Sound
 				if (attack_frame == 52)
 					{
-					game_sound_play(ColtTaunt)
+					game_sound_play(voiceline().colt.taunt)
 					}
 					
 			

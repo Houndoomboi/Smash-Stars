@@ -14,7 +14,8 @@ function poco_capo_counter()
 				attack_frame = max(--attack_frame, 0);
 			
 				//Animation
-				anim_sprite = spr_poco_capo_counter;
+				
+				anim_sprite = character_name = "Sirius" ? spr_poco_capo_counter_shadow : spr_poco_capo_counter;
 				anim_frame = 0;
 				anim_speed = 0;
 				

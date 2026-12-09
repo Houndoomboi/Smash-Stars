@@ -1,3 +1,30 @@
+/*
+Reminder that this is optional and you can still just put the sounds directly in
+I did this so it is easy to change out sounds in the future, instead of having to go
+through a lot of scripts (and I also built in randomization so you dont have to make more scripts.)
+
+How to use: 
+
+call voiceline().character.attack to get the related voiceline
+Ex: shelly ground special would be voiceline().shelly.ground_special
+
+since knockout lines were hardcoded differently, you need to do
+voiceline().character.knockout[0] and voiceline().character.knockout[1] instead.
+
+
+How to add:
+
+for a new chatracter, just copy and paste one of the older ones below
+to add lines, give it a name, then the sound
+ex: air_strong: sound1,
+for a random line, do r([]) around a list of sounds
+ex: taunt: r([sound1,sound2]),
+
+for hurt and knockout lines, copy a previous chatacter and change the values
+*/
+
+
+
 function voiceline() {
 	
 	_voiceline = {

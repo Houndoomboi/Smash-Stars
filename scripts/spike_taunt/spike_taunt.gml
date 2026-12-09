@@ -25,16 +25,23 @@ function spike_taunt()
 			case PHASE.start:
 				{
 				//Animation
-				anim_set(spr_spike_taunt, 0, 0.15);
-				attack_frame = anim_calculate_length(spr_spike_taunt, 0.15);
+				anim_set(spr_spike_taunt, 0, 0.1);
+				attack_frame = anim_calculate_length(spr_spike_taunt, 0.1);
 				return;
 				}
 			case 0:
 				{
+				if (attack_frame == 52)
+				{
+						
+				}
 		
 				//Taunt canceling
 				if (attack_frame < 42)
 					{
+					if (irandom(1999) == 0) {	
+						game_sound_play(voiceline().spike.unused_top_secret_voiceline);
+					}
 					if (run && check_walk()) run = false;
 					if (run && check_dash()) run = false;
 					if (run && check_crouch()) run = false;

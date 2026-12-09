@@ -21,7 +21,7 @@ function crow_special()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_crow_daggertoss;
+				anim_sprite = argument_count > 1 ? argument[1] : spr_crow_daggertoss;
 				anim_frame = 0;
 
 		

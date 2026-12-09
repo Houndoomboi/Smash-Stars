@@ -27,7 +27,7 @@ function El_Primo_Shine()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_primo_shine;
+				anim_sprite = argument_count > 1 ? argument[1] : spr_primo_shine;
 				anim_frame = 0;
 				anim_speed = 0;
 			

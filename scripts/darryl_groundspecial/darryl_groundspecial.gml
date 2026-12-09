@@ -24,7 +24,7 @@ function darryl_groundspecial()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_darryl_ground_special;
+				anim_sprite = argument_count > 1 ? argument[1] : spr_darryl_ground_special;
 				anim_frame = 0;
 				anim_speed = 0;
 				

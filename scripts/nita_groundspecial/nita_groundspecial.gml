@@ -21,7 +21,7 @@ function nita_groundspecial()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_nita_special_call;
+				anim_sprite = argument_count > 1 ? argument[1] : spr_nita_special_call;
 				anim_frame = 0;
 
 		

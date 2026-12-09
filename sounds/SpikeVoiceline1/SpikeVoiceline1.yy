@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"SpikeVoiceline1.wav",
+  "tags":[
+    "Voiceline",
+  ],
   "volume":1.0,
 }

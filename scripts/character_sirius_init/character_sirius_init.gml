@@ -17,6 +17,7 @@ function character_sirius_init()
 	//Properties
 	if (_set_properties)
 		{
+		
 		//Collision box
 		collision_box = spr_spike_collision_box;
 	
@@ -220,6 +221,9 @@ function character_sirius_init()
 		knockout_voice1 = voiceline().sirius.knockout[0];
 		
 		knockout_voice2 = voiceline().sirius.knockout[1];
+		
+		copied_char = noone;
+		initial_attack_frame = 0;
 		}
 
 	//States
@@ -244,8 +248,8 @@ function character_sirius_init()
 		my_attacks[$ "Nspec"		] = sirius_special;
 		my_attacks[$ "Uspec"		] = sirius_airspecial;
 				 
-		my_attacks[$ "Grab"			] = spike_grab;
-		my_attacks[$ "Dash_Grab"	] = spike_grab;
+		my_attacks[$ "Grab"			] = sirius_grab;
+		my_attacks[$ "Dash_Grab"	] = sirius_grab;
 		my_attacks[$ "Pummel"		] = basic_pummel;
 		my_attacks[$ "Zair"			] = -1;
 				 
@@ -258,7 +262,7 @@ function character_sirius_init()
 		my_attacks[$ "Ledge_Attack"	] = spike_jab;
 		my_attacks[$ "Item_Throw"	] = basic_item_throw;
 		my_attacks[$ "Item_Attack"	] = basic_item_attack;
-		my_attacks[$ "Taunt"		] = spike_taunt;
+		my_attacks[$ "Taunt"		] = sirius_taunt;
 		my_attacks[$ "Final_Smash"	] = blocky_final_smash;
 		}
 		

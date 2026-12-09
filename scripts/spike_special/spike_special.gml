@@ -23,7 +23,7 @@ function spike_special()
 		if (_phase == PHASE.start)
 			{
 			//Animation
-			anim_sprite = spr_spike_special;
+			anim_sprite = argument_count > 1 ? argument[1] : spr_spike_special;
 			anim_frame = 0;
 			anim_speed = 0;
 		

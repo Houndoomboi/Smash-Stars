@@ -61,6 +61,10 @@ function knock_out()
                 game_sound_play(knockout_voice1);
             }
 			
+		if (character_name == "Sirius") {
+			copied_char = noone;
+		}
+			
 	//Default KO
 	if (_ko)
 		{
