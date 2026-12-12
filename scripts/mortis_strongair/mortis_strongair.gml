@@ -1,17 +1,15 @@
 function mortis_strongair()
 	{
-	//Down Aerial
+	//Forward Special
+	/*
+	- Multihit attack
+	- Can be slightly angled
+	- The final hit bounces off opponents
+	*/
 	var run = true;
 	var _phase = argument_count > 0 ? argument[0] : attack_phase;
 	//Timer
 	attack_frame = max(--attack_frame, 0);
-	friction_gravity(air_friction, grav, max_fall_speed);
-	fastfall_try();
-	allow_hitfall();
-	aerial_drift();
-	//Canceling
-	if (run && cancel_ground_check()) then run = false;
-
 	//Phases
 	if (run)
 		{
@@ -21,88 +19,95 @@ function mortis_strongair()
 				{
 				//Animation
 				anim_sprite = spr_mortis_strongair;
-				anim_speed = 0;
 				anim_frame = 0;
-				landing_lag = 22;
-				speed_set(0, -1, true, true);
-				attack_frame = 12;
+				anim_speed = 0;
+				landing_lag = 20;
+		
+				attack_frame = 15;
 				return;
 				}
-			//Startup -> Active
+			//Startup
 			case 0:
 				{
-				if (attack_frame == 8)
+				//Animation
+				if (attack_frame == 10)
 					anim_frame = 1;
-				if (attack_frame == 4)
+				if (attack_frame == 5)
 					anim_frame = 2;
-				
+			
 				if (attack_frame == 0)
 					{
+					//Animation
 					anim_frame = 3;
-			
+				
+					attack_frame = 10;
 					attack_phase++;
-					attack_frame = 13;
-					
-					game_sound_play(snd_swing2);
-					
+				
+					//VFX
+					var _vfx = vfx_create(spr_dust_dash_medium, 1, 0, 34, x, (bbox_bottom - 1) - 1, 2, 0, "VFX_Layer_Below");
+					_vfx.vfx_xscale = 2 * facing;
+				
 					//Initial hit
-					var _hitbox = hitbox_create_melee(8, 36, 0.5, 1, 12, 7, 0.8, 8, 220, 2, SHAPE.circle, 0, FLIPPER.autolink_center);
+					var _hitbox = hitbox_create_magnetbox(4, 4.5, 1.5, 0.6, 1, 5, 32, 0, 15, 1, SHAPE.square, 0);
 					_hitbox.hit_vfx_style = HIT_VFX.slash_weak;
-					_hitbox.hit_sfx = snd_hit_weak1;
-					_hitbox.di_angle = 0;
-					_hitbox.drift_di_multiplier = 0;
-					_hitbox.asdi_multiplier = 0;
-					_hitbox.techable = false;
-					_hitbox.background_clear_allow = false;
-					_hitbox.custom_hitstun = 10;
 					}
 				break;
 				}
-			//Active -> Endlag
+			//Rush
 			case 1:
 				{
-				if (attack_frame == 12)
-					anim_frame = 4;
-				
-				if (attack_frame == 11)
-					{
-					anim_frame = 5;
-					
-					//Spike
-					var _hitbox = hitbox_create_melee(0, 58, 0.4, 0.9, 8, 6, 0.8, 8, 220, 7, SHAPE.circle, 1);
-					_hitbox.hit_vfx_style = HIT_VFX.slash_medium;
-					_hitbox.hit_sfx = snd_hit_strongfist;
-					_hitbox.knockback_state = PLAYER_STATE.balloon;
-					}
-				
-				if (attack_frame == 9)
-					anim_frame = 6;
-				if (attack_frame == 4)
-					anim_frame = 7;
+				speed_set(12 * facing, 0);
 			
+				if check_ledge_grab() return;
+			
+				//Animation / Looping hits
+				if (attack_frame % 3 == 0)
+					{
+					anim_frame++;
+					if (anim_frame > 5)
+						{
+						anim_frame = 3;
+						}
+					hitbox_group_reset_all();
+					var _hitbox = hitbox_create_magnetbox(4, 4.5, 1.5, 0.6, 1, 3, 15, 1, 15, 3, SHAPE.square, 0);
+					_hitbox.hit_sfx = snd_hit_weak1;
+					_hitbox.hit_vfx_style = HIT_VFX.slash_weak;
+					}
+			
+				//Final Hit
 				if (attack_frame == 0)
 					{
-					landing_lag = 6;
+					anim_frame = 6;
 					attack_phase++;
-					attack_frame = attack_connected() ? 12 : 22;
-					}
-					if attack_connected()
-					{
-					speed_set = -7
-					landing_lag = 6;
+					attack_frame = 30;
+				
+					var _hitbox = hitbox_create_melee(4, 4.5, 1.5, 0.6, 5, 9, 0.8, 15, 50, 6, SHAPE.square, 1);
+					_hitbox.hit_vfx_style = HIT_VFX.slash_medium;
+				
+					speed_set(0, -1, false, false);
 					}
 				break;
 				}
-					
-			//Finish
+			//Endlag
 			case 2:
 				{
+				//Bounce back
+				if (attack_frame == 25 && hitbox_group_connected(1))
+					{
+					speed_set(-5 * facing, -7, false, false);
+					attack_frame = 7; //Whiff lag
+					}
+				if (attack_frame < 25)
+					{
+					friction_gravity(air_friction, 0.3, max_fall_speed);
+					}
+			
 				//Animation
-				if (attack_frame == 18)
+				if (attack_frame == 17)
 					anim_frame = 8;
-				if (attack_frame == 9)
+				if (attack_frame == 5)
 					anim_frame = 9;
-				
+		
 				if (attack_frame == 0)
 					{
 					attack_stop(PLAYER_STATE.aerial);
@@ -113,5 +118,8 @@ function mortis_strongair()
 		}
 	//Movement
 	move();
+
+
 	}
+
 /* Copyright 2025 Springroll Games / Yosi */
