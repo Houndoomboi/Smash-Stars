@@ -167,7 +167,7 @@ function character_data_get_all()
 			spr_sirius_palette,
 			spr_sirius_css_icon,
 			spr_sirius_portrait,
-			spr_poco_HUD,
+			spr_sirius_HUD,
 			spr_sirius_stockicons,
 			spr_sirius_portrait,
 			song_default_victory,

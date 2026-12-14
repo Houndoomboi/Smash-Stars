@@ -9,7 +9,7 @@ It is automatically run at the start of the game.
 */
 
 //Locked Characters
-#macro default_locked_characters	    ["Sirius"]
+#macro default_locked_characters	    ["Sirius", "Nita"]
 
 
 //Version

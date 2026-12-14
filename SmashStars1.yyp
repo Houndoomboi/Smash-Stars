@@ -311,7 +311,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"SmashStars1",
   "resources":[
@@ -3003,6 +3003,8 @@
     {"id":{"name":"spr_sidebar_replays","path":"sprites/spr_sidebar_replays/spr_sidebar_replays.yy",},},
     {"id":{"name":"spr_sirius_airdodge","path":"sprites/spr_sirius_airdodge/spr_sirius_airdodge.yy",},},
     {"id":{"name":"spr_sirius_airspecial","path":"sprites/spr_sirius_airspecial/spr_sirius_airspecial.yy",},},
+    {"id":{"name":"spr_sirius_airstrong","path":"sprites/spr_sirius_airstrong/spr_sirius_airstrong.yy",},},
+    {"id":{"name":"spr_sirius_airweak","path":"sprites/spr_sirius_airweak/spr_sirius_airweak.yy",},},
     {"id":{"name":"spr_sirius_arcadeWin","path":"sprites/spr_sirius_arcadeWin/spr_sirius_arcadeWin.yy",},},
     {"id":{"name":"spr_sirius_bury","path":"sprites/spr_sirius_bury/spr_sirius_bury.yy",},},
     {"id":{"name":"spr_sirius_crouch_loop","path":"sprites/spr_sirius_crouch_loop/spr_sirius_crouch_loop.yy",},},
@@ -3015,6 +3017,7 @@
     {"id":{"name":"spr_sirius_ground_strong","path":"sprites/spr_sirius_ground_strong/spr_sirius_ground_strong.yy",},},
     {"id":{"name":"spr_sirius_groundweak","path":"sprites/spr_sirius_groundweak/spr_sirius_groundweak.yy",},},
     {"id":{"name":"spr_sirius_hit","path":"sprites/spr_sirius_hit/spr_sirius_hit.yy",},},
+    {"id":{"name":"spr_sirius_HUD","path":"sprites/spr_sirius_HUD/spr_sirius_HUD.yy",},},
     {"id":{"name":"spr_sirius_idle","path":"sprites/spr_sirius_idle/spr_sirius_idle.yy",},},
     {"id":{"name":"spr_Sirius_jump","path":"sprites/spr_Sirius_jump/spr_Sirius_jump.yy",},},
     {"id":{"name":"spr_Sirius_jumpmid","path":"sprites/spr_Sirius_jumpmid/spr_Sirius_jumpmid.yy",},},

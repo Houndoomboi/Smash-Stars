@@ -1,8 +1,8 @@
 function ArcadeHandler(){
 	stageArray = [rm_stage_giftshop,rm_darrylship,rm_primoring,rm_gemmine,rm_mortuary,
 	rm_stage_ranger_ranch,rm_rumblejungle,rm_stage_loveswamp];
-	charArray = ["Shelly","Colt","Spike","Crow","Darryl","El Primo","Leon","Mortis","Nita",
-	"Poco"]
+	charArray = ["Shelly","Colt","Spike","Crow","Darryl","El Primo","Leon","Mortis",
+	"Poco", "Poco_P"]
 	
 	
 	
