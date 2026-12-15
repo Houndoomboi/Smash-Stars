@@ -25,5 +25,5 @@
   "tags":[
     "Voiceline",
   ],
-  "volume":1.0,
+  "volume":0.5,
 }

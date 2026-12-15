@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"darryl_grab",
   "parent":{
-    "name":"Attacks",
-    "path":"folders/Characters/Darryl/Attacks.yy",
+    "name":"Scripts",
+    "path":"folders/Characters/Darryl/Attacks/Scripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
