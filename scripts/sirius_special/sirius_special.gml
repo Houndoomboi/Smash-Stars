@@ -30,6 +30,7 @@ function sirius_special()
 		case "Poco_P":
 			Poco_Ground_Special(_phase,spr_poco_chargeshot_1shadow); break;
 		case "Shelly":
+			//sprite_scale = 0.6;
 			shelly_special(_phase,spr_shelly_shot_shadow); break;
 		case "Spike":
 			spike_special(_phase,spr_spike_special_shadow); break;

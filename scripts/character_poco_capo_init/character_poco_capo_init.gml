@@ -294,7 +294,7 @@ function character_poco_capo_init()
 		my_sprites[$ "Shield_Break"		] = anim_define_ext(spr_colt_shieldbreak, 0, 0.12, 1, 0, 1, 0, 0, true, -1);
 		my_sprites[$ "Parry_Stun"		] = spr_colt_shieldbreak;
 		my_sprites[$ "Spot_Dodge"		] = spr_poco_dodge;
-		my_sprites[$ "Bury"				] = spr_colt_bury;
+		my_sprites[$ "Bury"				] = spr_poco_bury;
 				 
 		my_sprites[$ "Hitlag"			] = spr_poco_hurt;
 		my_sprites[$ "Hitstun"			] = spr_poco_hurt;

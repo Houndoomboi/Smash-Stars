@@ -294,7 +294,7 @@ function character_leon_init()
 		my_sprites[$ "Shield_Break"		] = anim_define_ext(spr_leon_hit, 0, 0.12, 1, 0, 1, 0, 0, true, -1);
 		my_sprites[$ "Parry_Stun"		] = spr_colt_shieldbreak;
 		my_sprites[$ "Spot_Dodge"		] = spr_leon_invis;
-		my_sprites[$ "Bury"				] = spr_colt_bury;
+		my_sprites[$ "Bury"				] = spr_leon_bury;
 				 
 		my_sprites[$ "Hitlag"			] = spr_leon_hit;
 		my_sprites[$ "Hitstun"			] = spr_leon_hit;

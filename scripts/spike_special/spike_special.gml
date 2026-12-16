@@ -60,6 +60,7 @@ function spike_special()
 			//Projectile
 			if (attack_frame == 18)
 				{
+				game_sound_play(voiceline().spike.ground_special);
 				var _proj = hitbox_create_projectile(32, 0, 0.5, 0.5, 6, 1, 0.0, 90, 19, SHAPE.square, 12, 0, FLIPPER.toward_hitbox_center);
 				_proj.hit_vfx_style = HIT_VFX.normal_medium;
 				_proj.hit_sfx = snd_hit_sizzle;

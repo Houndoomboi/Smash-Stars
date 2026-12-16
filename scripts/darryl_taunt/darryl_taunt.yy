@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"darryl_taunt",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"darryl_taunt",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Characters/Darryl/Attacks/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

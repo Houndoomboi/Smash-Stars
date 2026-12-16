@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_colt_groundspecial",
   "bboxMode":0,
-  "bbox_bottom":54,
+  "bbox_bottom":53,
   "bbox_left":2,
   "bbox_right":57,
   "bbox_top":6,
