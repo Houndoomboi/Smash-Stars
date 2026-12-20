@@ -2077,6 +2077,7 @@
     {"id":{"name":"Penny","path":"sprites/Penny/Penny.yy",},},
     {"id":{"name":"quickplayicon","path":"sprites/quickplayicon/quickplayicon.yy",},},
     {"id":{"name":"Quit","path":"sprites/Quit/Quit.yy",},},
+    {"id":{"name":"Random_Css","path":"sprites/Random_Css/Random_Css.yy",},},
     {"id":{"name":"Ready","path":"sprites/Ready/Ready.yy",},},
     {"id":{"name":"Ruleset","path":"sprites/Ruleset/Ruleset.yy",},},
     {"id":{"name":"settingsicon","path":"sprites/settingsicon/settingsicon.yy",},},
