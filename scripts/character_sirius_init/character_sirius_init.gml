@@ -242,8 +242,8 @@ function character_sirius_init()
 				 
 		my_attacks[$ "Fsmash"		] = sirius_groundstrong;
 				 
-		my_attacks[$ "Nair"			] = spike_airlight;
-		my_attacks[$ "Dair"			] = spike_airstrong;
+		my_attacks[$ "Nair"			] = sirius_lightair;
+		my_attacks[$ "Dair"			] = sirius_strongair;
 				 
 		my_attacks[$ "Nspec"		] = sirius_special;
 		my_attacks[$ "Uspec"		] = sirius_airspecial;

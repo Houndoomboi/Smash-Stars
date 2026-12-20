@@ -59,17 +59,17 @@ function character_elprimo_init()
 		jostle_strength = jostle_strength_default;
 	
 		//Walking
-		walk_speed = 8;
+		walk_speed = 7.5;
 		walk_accel = 0.5;
 		walk_turn_time = 6;
 	
 		//Dashing
-		dash_speed = 9;
+		dash_speed = 8.5;
 		dash_time = 9;
 		dash_accel = 8;
 	
 		//Running
-		run_speed = 8;
+		run_speed = 7.5;
 		run_accel = 0.8;
 		run_turn_time = 5;
 		run_turn_accel = 1;

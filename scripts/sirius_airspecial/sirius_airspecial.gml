@@ -59,8 +59,6 @@ function sirius_airspecial()
 				
 				if (attack_frame == 0)
 					{
-					anim_frame = 8;
-					game_sound_play(prng_choose(1, Leon_sneakytime, Leon_Invisibility));
 					attack_phase++;
 					
 					

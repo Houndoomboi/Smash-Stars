@@ -15,7 +15,7 @@
   "name":"Nita_Yeah",
   "parent":{
     "name":"Voicelines",
-    "path":"folders/Characters/Nita/Voicelines.yy",
+    "path":"folders/Characters/Disabled Characters/Nita/Voicelines.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

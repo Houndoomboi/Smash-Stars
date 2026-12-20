@@ -6,7 +6,7 @@
   "name":"character_nita_init",
   "parent":{
     "name":"Nita",
-    "path":"folders/Characters/Nita.yy",
+    "path":"folders/Characters/Disabled Characters/Nita.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
