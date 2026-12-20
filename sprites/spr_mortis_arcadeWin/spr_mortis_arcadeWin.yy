@@ -81,8 +81,8 @@
   "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
-    "name":"Default",
-    "path":"texturegroups/Default",
+    "name":"texture_character_mortis",
+    "path":"texturegroups/texture_character_mortis",
   },
   "type":0,
   "VTile":false,
