@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"sirius_lightair",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"sirius_lightair",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Characters/Sirius/Attacks/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

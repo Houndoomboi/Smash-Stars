@@ -35,7 +35,7 @@
   "origin":9,
   "parent":{
     "name":"Sprites",
-    "path":"folders/Characters/Nita/Attacks/Sprites.yy",
+    "path":"folders/Characters/Disabled Characters/Nita/Attacks/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

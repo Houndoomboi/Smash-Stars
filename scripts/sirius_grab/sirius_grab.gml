@@ -16,7 +16,7 @@ function sirius_grab()
 			case PHASE.start:
 				{
 				//Animation
-				anim_sprite = spr_ganon_fspec;
+				anim_sprite = spr_sirius_grab;
 				anim_speed = 0;
 				anim_frame = 0;
 			
@@ -44,7 +44,7 @@ function sirius_grab()
 			
 					attack_phase++;
 					attack_frame = 15;
-					hitbox_create_detectbox(32, 0, 0.6, 0.6, 15, SHAPE.square, 0);
+					hitbox_create_detectbox(70, -15, 0.6, 0.6, 15, SHAPE.square, 0);
 					speed_set(0 * facing, 0, false, false);
 					}
 				break;
@@ -58,7 +58,7 @@ function sirius_grab()
 				if (attack_frame == 9)
 					anim_frame = 7;
 				if (attack_frame == 6)
-					anim_frame = 8;
+					anim_frame = 6;
 				if (attack_frame == 3)
 					anim_frame = 7;
 				
@@ -90,11 +90,11 @@ function sirius_grab()
 				
 				//Animation
 				if (attack_frame == 19)
-					anim_frame = 9;
-				if (attack_frame == 13)
 					anim_frame = 10;
-				if (attack_frame == 6)
+				if (attack_frame == 13)
 					anim_frame = 11;
+				if (attack_frame == 6)
+					anim_frame = 12;
 			
 				//Grab ledges
 				if (check_ledge_grab()) then return;
@@ -136,7 +136,7 @@ function sirius_grab()
 					case INV.superarmor:
 						if (on_ground())
 							{
-							anim_frame = 12;	
+							anim_frame = 9;	
 							attack_phase = 3;
 							attack_frame = 55;
 							command_grab(_target, 48, -32);
@@ -144,10 +144,10 @@ function sirius_grab()
 							}
 						else
 							{
-							anim_frame = 18;
+							anim_frame = 8;
 							attack_phase = 4;
 							attack_frame = 15;
-							command_grab(_target, 38, 28);
+							command_grab(_target, 60, 28);
 							with (_target)
 								{
 								player_move_to_front();
@@ -174,18 +174,18 @@ function sirius_grab()
 					}
 					
 				if (attack_frame == 40)
-					anim_frame = 13;
+					anim_frame = 6;
 				if (attack_frame == 32)
-					anim_frame = 14;
+					anim_frame = 7;
 				if (attack_frame == 10)
-					anim_frame = 16;
+					anim_frame = 7;
 				if (attack_frame == 5)
-					anim_frame = 17;
+					anim_frame = 7;
 			
 				if (attack_frame == 18)
 					{
-					anim_frame = 15;
-					var _hitbox = hitbox_create_melee(32, -16, 0.5, 0.5, 12, 10, 0, 5, 270, 1, SHAPE.square, 1);
+					anim_frame = 8;
+					var _hitbox = hitbox_create_melee(60, -16, 0.5, 0.5, 12, 10, 0, 5, 270, 1, SHAPE.square, 1);
 					_hitbox.hit_sfx = snd_hit_explosion_retro;
 					_hitbox.hit_vfx_style = [HIT_VFX.explosion, HIT_VFX.magic];
 					_hitbox.di_angle = 0;
@@ -208,9 +208,9 @@ function sirius_grab()
 				grabbed_id.y = y + 28;
 			
 				if (attack_frame == 13)
-					anim_frame = 19;
+					anim_frame = 9;
 				if (attack_frame == 10)
-					anim_frame = 20;
+					anim_frame = 10;
 				if (attack_frame == 6)
 					{
 					anim_frame = 21;

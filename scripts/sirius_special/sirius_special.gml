@@ -22,13 +22,13 @@ function sirius_special()
 		case "Leon":
 			leon_special(_phase,spr_leon_invis_shadow); break;
 		case "Mortis":
-			mortis_groundspecial(_phase,noone); break;
+			mortis_groundspecial(_phase,spr_mortis_groundspecial_shadow); break;
 		case "Nita":
 			nita_groundspecial(_phase,noone); break;
 		case "Poco":
 			poco_capo_counter(_phase, argument[1]); break;
 		case "Poco_P":
-			Poco_Ground_Special(_phase,spr_poco_chargeshot_1shadow); break;
+			Poco_Ground_Special(_phase,spr_poco_capo_counter_shadow); break;
 		case "Shelly":
 			//sprite_scale = 0.6;
 			shelly_special(_phase,spr_shelly_shot_shadow); break;
