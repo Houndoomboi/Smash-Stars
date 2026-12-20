@@ -1,4 +1,4 @@
-function colt_taunt_1()
+function darryl_taunt()
 	{
 	///Taunt for Colt
 	var run = true;
