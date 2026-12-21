@@ -18,11 +18,11 @@ It is automatically run at the start of the game.
 #macro web_export						(os_type == os_operagx || os_browser != browser_not_a_browser) //{bool} Whether the game is using one of the GameMaker web exports (HTML5 or Opera GX) or not.
 
 //Server
-#macro server_key_random_matchmaking	"--" //{string} The key used by the random matchmaking server to make sure the right game is connecting. Should be a long, randomly generated string.
-#macro server_key_private_lobby			"HW3LXPtjvp" //{string} The key used by the private lobby server to make sure the right game is connecting. Should be a long, randomly generated string.
+#macro server_key_random_matchmaking	"random_key" //{string} The key used by the random matchmaking server to make sure the right game is connecting. Should be a long, randomly generated string.
+#macro server_key_private_lobby			"lobby_key" //{string} The key used by the private lobby server to make sure the right game is connecting. Should be a long, randomly generated string.
     
-#macro server_ip_address				"52.1.57.82" //{string} The IP address of the matchmaking server.
-#macro server_port						63567 //{int} The port on the matchmaking server to communicate through.
+#macro server_ip_address				"77.112.155.161" //{string} The IP address of the matchmaking server.
+#macro server_port						64536 //{int} The port on the matchmaking server to communicate through.
 
 //Savefiles
 #macro savefile_profiles				"profiles.sav" //{string} The filename to save profile data to.

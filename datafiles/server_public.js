@@ -16,11 +16,11 @@ last_timestamp = Date.now();
 var server = {};
 server.match_id_counter = 0;
 server.supported_game_versions = [ //All versions of the game that the server can separately matchmake for.
-	"1.4.6",
+	"1.4.7",
 ];
 server.server_keys = { //Any packets that don't have the correct key will be completely ignored.
-	random_matchmaking: "---",
-	private_lobby: "---",
+	random_matchmaking: "random_key",
+	private_lobby: "lobby_key",
 };
 server.random_matchmaking_limit = 2; //How many players can be in the array at once
 server.holepunching_pairs_limit = 1000; //How many players can be holepunching at the same time
@@ -30,8 +30,8 @@ server.holepunching_pairs_inactive_timer = 7; //How long it takes before someone
 server.private_lobby_inactive_timer = 600; //How long it takes before someone is removed from the private lobby map, in seconds
 server.logging_interval = 14400;//3600; //The time between each log file is created, in seconds
 server.log_connected_ips = false;
-server.udp_port = 63567;
-server.latest_version = "1.4.6";
+server.udp_port = 64536;
+server.latest_version = "1.4.7";
 server.news = "There is no news or announcements!";
 
 //Data structures
