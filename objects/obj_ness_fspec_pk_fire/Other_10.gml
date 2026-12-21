@@ -6,7 +6,7 @@ _c.lifetime -= 1;
 //Multihit
 if (_c.lifetime % 50 == 0)
 	{
-	var _hitbox = hitbox_create_melee(0, -16, 1.0, 1.0, 1, 1, 0.0, 1, 90, 3, SHAPE.square, 0, FLIPPER.toward_hitbox_center);
+	var _hitbox = hitbox_create_melee(0, -16, 1.0, 1.0, 6, 1, 0.0, 1, 90, 3, SHAPE.square, 0, FLIPPER.toward_hitbox_center);
 	_hitbox.asdi_multiplier = 2;
 	_hitbox.techable = false;
 	_hitbox.hit_restriction = HIT_RESTRICTION.not_combo;
