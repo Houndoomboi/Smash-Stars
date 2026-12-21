@@ -152,16 +152,16 @@ function poco_capo_strong(){
 					attack_frame = 8;
 					
 					//*Chrom
-					var _damage = calculate_smash_damage(12);
-					speed_set(8 * facing, 0, false, false)
-					var _hitbox = hitbox_create_melee(43, -29, 1.4, 1, _damage, 8, 0.7, 23, 40, 1, SHAPE.circle, 0);
+					var _damage = calculate_smash_damage(8);
+					speed_set(6 * facing, 0, false, false)
+					var _hitbox = hitbox_create_melee(43, -29, 1.4, 1, _damage, 8, 0.5, 23, 40, 1, SHAPE.circle, 0);
 					_hitbox.hit_vfx_style = [HIT_VFX.slash_strong, HIT_VFX.normal_medium];
 					_hitbox.hit_sfx = snd_hit_strongfist;
 					_hitbox.shieldstun_scaling = 0.1;
 					_hitbox.hitstun_scaling = 0.5;
 					_hitbox.knockback_state = PLAYER_STATE.balloon;
 					_hitbox.knockback_formula = KNOCKBACK_FORMULA.stronger;
-					var _hitbox = hitbox_create_melee(73, -21, 1.2, 0.9, _damage, 8, 0.7, 23, 40, 1, SHAPE.circle, 0);
+					var _hitbox = hitbox_create_melee(73, -21, 1.2, 0.9, _damage, 8, 0.5, 23, 40, 1, SHAPE.circle, 0);
 					_hitbox.hit_vfx_style = [HIT_VFX.slash_strong, HIT_VFX.normal_medium];
 					_hitbox.hit_sfx = snd_hit_strong0;
 					_hitbox.shieldstun_scaling = 0.1;
@@ -225,7 +225,7 @@ function poco_capo_strong(){
 					{
 					anim_frame = 11;
 					attack_phase++;
-					attack_frame = 18;
+					attack_frame = 24;
 					}
 				break;
 				}

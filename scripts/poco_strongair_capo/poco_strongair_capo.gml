@@ -73,7 +73,7 @@ function poco_strongair_capo()
 					{
 					anim_frame = 8;
 				
-					var _hitbox = hitbox_create_melee(0, 0, 1, 1.1, 6, 6, 1, 12, 60, 3, SHAPE.square, 1);
+					var _hitbox = hitbox_create_melee(0, 0, 1, 1.1, 4, 6, 1, 12, 60, 3, SHAPE.square, 1);
 					_hitbox.hit_vfx_style = HIT_VFX.normal_medium;
 					_hitbox.hit_sfx = snd_hit_strong0;
 					}

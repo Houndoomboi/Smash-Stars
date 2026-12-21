@@ -26,7 +26,7 @@ function character_sirius_init()
 		hurtbox_crouch_sprite = spr_basic_hurtbox_crouch;
 	
 		//Weight
-		weight_multiplier = 0.9;
+		weight_multiplier = 1.2;
 	
 		//Gravity
 		grav = 0.4;
