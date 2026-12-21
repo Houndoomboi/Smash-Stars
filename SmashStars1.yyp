@@ -307,12 +307,12 @@
     {"$GMIncludedFile":"","%Name":"PFE FAQ.txt","CopyToMask":3035426170322551022,"filePath":"datafiles","name":"PFE FAQ.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"PFE License.txt","CopyToMask":0,"filePath":"datafiles","name":"PFE License.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"PFE Patch Notes 1.4.7.txt","CopyToMask":0,"filePath":"datafiles","name":"PFE Patch Notes 1.4.7.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
-    {"$GMIncludedFile":"","%Name":"server_public.js","CopyToMask":-1,"filePath":"datafiles","name":"server_public.js","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+    {"$GMIncludedFile":"","%Name":"server_public.js","CopyToMask":0,"filePath":"datafiles","name":"server_public.js","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
   ],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"SmashStars1",
   "resources":[
