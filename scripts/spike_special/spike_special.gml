@@ -84,7 +84,7 @@ function spike_special()
 				_vfx.vfx_xscale = 2 * facing;
 				
 				//Cooldown
-				attack_cooldown_set(50);
+				attack_cooldown_set(150);
 				}
 			
 			//End
