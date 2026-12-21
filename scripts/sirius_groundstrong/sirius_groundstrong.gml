@@ -90,7 +90,7 @@ function sirius_groundstrong()
 					{
 					anim_frame = 5;
 					var _damage = calculate_smash_damage(20);
-					var _hitbox = hitbox_create_melee(80, -20, 2, 0.8, _damage, 6, 0.7, 15, 30, 3, SHAPE.circle, 0, FLIPPER.sakurai);
+					var _hitbox = hitbox_create_melee(80, -20, 2, 0.8, _damage, 6, 0.85, 15, 30, 3, SHAPE.circle, 0, FLIPPER.sakurai);
 					_hitbox.hit_vfx_style = HIT_VFX.slash_strong;
 					_hitbox.hit_sfx = snd_hit_strongfist;
 					_hitbox.extra_hitlag = 5;

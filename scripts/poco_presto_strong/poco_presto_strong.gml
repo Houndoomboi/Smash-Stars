@@ -189,7 +189,7 @@ function poco_presto_strong(){
 					_hitbox.hitstun_scaling = 0.5;
 					_hitbox.knockback_state = PLAYER_STATE.balloon;
 					_hitbox.knockback_formula = KNOCKBACK_FORMULA.stronger;
-					var _hitbox = hitbox_create_melee(70, -17, 1.3, 1, _damage, 8, 0.5, 23, 40, 1, SHAPE.circle, 0);
+					var _hitbox = hitbox_create_melee(70, -17, 0.3, 1, _damage, 8, 0.5, 23, 40, 1, SHAPE.circle, 0);
 					_hitbox.hit_vfx_style = [HIT_VFX.slash_strong, HIT_VFX.normal_medium];
 					_hitbox.hit_sfx = snd_hit_strong0;
 					_hitbox.shieldstun_scaling = 0.1;
