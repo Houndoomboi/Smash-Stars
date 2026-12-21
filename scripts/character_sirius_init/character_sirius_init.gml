@@ -258,8 +258,8 @@ function character_sirius_init()
 		my_attacks[$ "Uthrow"		] = basic_uthrow_combo;
 		my_attacks[$ "Dthrow"		] = basic_dthrow_combo;
 		
-		my_attacks[$ "Getup_Attack"	] = spike_jab;
-		my_attacks[$ "Ledge_Attack"	] = spike_jab;
+		my_attacks[$ "Getup_Attack"	] = sirius_jab;
+		my_attacks[$ "Ledge_Attack"	] = sirius_jab;
 		my_attacks[$ "Item_Throw"	] = basic_item_throw;
 		my_attacks[$ "Item_Attack"	] = basic_item_attack;
 		my_attacks[$ "Taunt"		] = sirius_taunt;
@@ -325,17 +325,17 @@ function character_sirius_init()
 		my_sprites[$ "Ledge_Getup"		] = spr_sirius_idle;
 		my_sprites[$ "Ledge_Jump"		] = spr_Sirius_jump;
 		my_sprites[$ "Ledge_Roll"		] = spr_sirius_airdodge;
-		my_sprites[$ "Ledge_Attack"		] = spr_spike_strong;
+		my_sprites[$ "Ledge_Attack"		] = spr_sirius_ground_strong;
 		my_sprites[$ "Ledge_Tether"		] = anim_define_ext(spr_basic_ledge_tether, 0, 0.3, 1, 0, 1, 0, 16, true, -1);
 		my_sprites[$ "Ledge_Trump"		] = spr_basic_ledge_trump;
 		my_sprites[$ "Wall_Cling"		] = -1;
-		my_sprites[$ "Wall_Jump"		] = spr_spike_jump;
+		my_sprites[$ "Wall_Jump"		] = spr_Sirius_jump;
 	
 		my_sprites[$ "Star_KO"			] = spr_sirius_hit;
 		my_sprites[$ "Screen_KO"		] = spr_sirius_screen_KO;
 				 
 		my_sprites[$ "Grabbing"			] = spr_basic_grabbing;
-		my_sprites[$ "Grabbed"			] = spr_spike_hurt;
+		my_sprites[$ "Grabbed"			] = spr_sirius_hit;
 		my_sprites[$ "Grab_Release"		] = anim_define(spr_sirius_crouch, anim_define(spr_sirius_crouch_loop));
 		}
 	}

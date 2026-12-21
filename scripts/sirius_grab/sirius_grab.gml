@@ -63,7 +63,6 @@ function sirius_grab()
 					anim_frame = 7;
 				
 				//VFX
-				vfx_create_color(spr_ganon_fspec_trail, 1, 0, 18, x + 32 * facing, y -15 + dcos(attack_frame * 10) * 15, 2, prng_number(0, 360));
 			
 				//Grab ledges
 				if (check_ledge_grab()) then return;
@@ -139,7 +138,7 @@ function sirius_grab()
 							anim_frame = 9;	
 							attack_phase = 3;
 							attack_frame = 55;
-							command_grab(_target, 48, -32);
+							command_grab(_target, 75, -40);
 							speed_set(0, 0, false, false);
 							}
 						else
