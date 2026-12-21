@@ -29,7 +29,7 @@ function spike_airspecial()
 					attack_phase++;
 					attack_frame = 60;
 					game_sound_play(snd_swing0);
-					speed_set(hsp, -8, true, false);
+					speed_set(hsp, -10, true, false);
 					}
 				break;
 				}

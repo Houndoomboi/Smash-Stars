@@ -75,7 +75,7 @@ function sirius_groundstrong()
 					attack_phase++;
 					attack_frame = 8;
 					var _damage = calculate_smash_damage(16);
-					var _hitbox = hitbox_create_melee(80, 0, 2, 0.8, _damage, 3, 0.7, 15, 60, 3, SHAPE.circle, 0, FLIPPER.from_player_center_horizontal);
+					var _hitbox = hitbox_create_melee(80, 0, 2, 0.8, _damage, 7, 0.7, 15, 60, 3, SHAPE.circle, 0, FLIPPER.from_player_center_horizontal);
 					_hitbox.hit_vfx_style = HIT_VFX.slash_strong;
 					_hitbox.hit_sfx = snd_hit_strong0;
 					_hitbox.shieldstun_scaling = 0.5;
@@ -90,7 +90,7 @@ function sirius_groundstrong()
 					{
 					anim_frame = 5;
 					var _damage = calculate_smash_damage(20);
-					var _hitbox = hitbox_create_melee(80, -20, 2, 0.8, _damage, 6, 0.7, 15, 30, 3, SHAPE.circle, 0, FLIPPER.sakurai);
+					var _hitbox = hitbox_create_melee(80, -20, 2, 0.8, _damage, 6, 1, 15, 30, 3, SHAPE.circle, 0, FLIPPER.sakurai);
 					_hitbox.hit_vfx_style = HIT_VFX.slash_strong;
 					_hitbox.hit_sfx = snd_hit_strongfist;
 					_hitbox.extra_hitlag = 5;
