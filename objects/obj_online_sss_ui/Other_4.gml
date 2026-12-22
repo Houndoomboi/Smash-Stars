@@ -7,8 +7,8 @@ mis_init();
 ui_cursor_add(0, room_width div 2, room_height div 2);
 
 //Important instances (you can get instance names from the room editor!)
-stage_name_label = inst_7F2CD651;
-stage_preview_image = inst_22AC303E;
+stage_name_label = inst_29AECC4D;
+stage_preview_image = inst_58773D5E;
 stage_select_timer_label = inst_4AFF8335;
 
 //Selection
