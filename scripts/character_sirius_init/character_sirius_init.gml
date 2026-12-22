@@ -215,7 +215,7 @@ function character_sirius_init()
 		callback_add(callback_passive, sirius_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, voiceline().sirius.hurt, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, SiriusHurt, CALLBACK_TYPE.permanent);
 		
 		
 		knockout_voice1 = voiceline().sirius.knockout[0];
@@ -340,3 +340,7 @@ function character_sirius_init()
 		}
 	}
 /* Copyright 2025 Springroll Games / Yosi */
+
+function SiriusHurt() {
+	game_sound_play(voiceline().sirius.hurt);
+}

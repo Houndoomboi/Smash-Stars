@@ -213,7 +213,7 @@ function character_crow_init()
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, voiceline().crow.hurt, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, CrowHurt, CALLBACK_TYPE.permanent);
 		
 		knockout_voice1 = voiceline().crow.knockout[0];
 		
@@ -335,3 +335,7 @@ function character_crow_init()
 		}
 	}
 /* Copyright 2025 Springroll Games / Yosi */
+
+function CrowHurt() {
+	game_sound_play(voiceline().crow.hurt);
+}

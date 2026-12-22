@@ -213,7 +213,7 @@ function character_darryl_init()
 		callback_add(callback_passive, bayonetta_fspec_afterburner_passive, CALLBACK_TYPE.permanent);
 		
 		draw_script = -1;
-		callback_add(callback_hurt, voiceline().darryl.hurt, CALLBACK_TYPE.permanent);
+		callback_add(callback_hurt, DarrylHurt, CALLBACK_TYPE.permanent);
 		
 		knockout_voice1 = voiceline().darryl.knockout[0];
 		
@@ -335,3 +335,7 @@ function character_darryl_init()
 		}
 	}
 /* Copyright 2025 Springroll Games / Yosi */
+
+function DarrylHurt() {
+	game_sound_play(voiceline().darryl.hurt);
+}

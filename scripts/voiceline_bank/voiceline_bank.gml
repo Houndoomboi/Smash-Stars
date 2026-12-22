@@ -29,7 +29,7 @@ function voiceline() {
 	
 	_voiceline = {
 		shelly: {
-			hurt: function(){game_sound_play(r([Shelly_hurt, snd_hit_strongfist, snd_hit_strong2]))},
+			hurt: r([Shelly_hurt, snd_hit_strongfist, snd_hit_strong2]),
 			knockout: [ShellyDie_1,ShellyDie_2],
 			taunt: r([BlingBling, Shelly_Haha, Asimigusta]),
 			ground_strong: Shelly_BOOM,
@@ -37,7 +37,7 @@ function voiceline() {
 		},
 		
 		colt: {
-			hurt: function(){game_sound_play(r([Colt_Hurt_1, Colt_Hurt_2, snd_hit_strong2]))},
+			hurt: r([Colt_Hurt_1, Colt_Hurt_2, snd_hit_strong2]),
 			knockout: [ColtDie_1,ColtDie_2],
 			taunt: r([ColtTaunt, Colt_Noobvl]),
 			air_special: PistolFire,
@@ -51,7 +51,7 @@ function voiceline() {
 		},
 		
 		crow: {
-			hurt: function(){game_sound_play(r([Crow_HurtSFX, Crow_HurtSFX_2, snd_hit_strong2]))},
+			hurt: r([Crow_HurtSFX, Crow_HurtSFX_2, snd_hit_strong2]),
 			knockout: [Crow_Clipped,Crow_Clipped],
 			taunt: r([TalkisCheapVFX, BossofBossesVFX]),
 			ground_special: Crow_DaggerSFX,
@@ -59,7 +59,7 @@ function voiceline() {
 		},
 		
 		primo: {
-			hurt: function(){game_sound_play(r([snd_hit_strongfist, Primo_Hurt_2, Primo_Hurt_1]))},
+			hurt: r([snd_hit_strongfist, Primo_Hurt_2, Primo_Hurt_1]),
 			knockout: [Primo_Adios,Primo_Adios_2],
 			taunt: r([Primo_ulose, Primo_tease, Primo_ShowGoesOn]),
 			ground_weak: r([Fist_Vfx, snd_hit_wind]),
@@ -68,7 +68,7 @@ function voiceline() {
 		},
 		
 		mortis: {
-			hurt: function(){game_sound_play(r([Mortisfiend, Mortisnooooo, snd_hit_strong2]))},
+			hurt: r([Mortisfiend, Mortisnooooo, snd_hit_strong2]),
 			knockout: [GloomandDoom,HowDareYou],
 			taunt: r([MortisSing, Mortis_Wounded, Mortis_Laugh]),
 			shovel: ShovelSlash,
@@ -77,7 +77,7 @@ function voiceline() {
 		},
 		
 		nita: {
-			hurt: function(){game_sound_play(r([Nita_Hurt_1, Nita_Hurt_2, snd_hit_strong2]))},
+			hurt: r([Nita_Hurt_1, Nita_Hurt_2, snd_hit_strong2]),
 			knockout: [Nita_Perish,Nita_Perish],
 			taunt: r([Nita_laugh, Nita_Yell]),
 			air_special: Bruce_Growl,
@@ -88,7 +88,7 @@ function voiceline() {
 		},
 		
 		leon: {
-			hurt: function(){game_sound_play(r([Leon_Hurt_1, Leon_Hurt_2, Leon_Hurt_3]))},
+			hurt: r([Leon_Hurt_1, Leon_Hurt_2, Leon_Hurt_3]),
 			knockout: [Leon_NITA,Leon_Notfair],
 			taunt: r([Leon_Watchthis, Leon_Lead, Leon_hahahaha]),
 			air_special: r([Leon_sneakytime,Leon_Invisibility]),
@@ -96,7 +96,7 @@ function voiceline() {
 		},
 		
 		darryl: {
-			hurt: function(){game_sound_play(r([Darryl_BlastYe, snd_hit_strongfist, snd_hit_strong2]))},
+			hurt: r([Darryl_BlastYe, snd_hit_strongfist, snd_hit_strong2]),
 			knockout: [Darryl_BiscutEatr,Darryl_Crabsticks],
 			taunt: r([Darryl_Whistle1, Darryl_Whistle2, Darryl_Whistle3]),
 			ground_special: r([Darryl_Roll1, Darryl_Roll3, Darryl_Roll5]),
@@ -104,7 +104,7 @@ function voiceline() {
 		},
 		
 		poco: {
-			hurt: function(){game_sound_play(r([Poco_NotCool, Poco_Woah, snd_hit_strong2]))},
+			hurt: r([Poco_NotCool, Poco_Woah, snd_hit_strong2]),
 			knockout: [Bone2Pick,BrokenGuitar],
 			change: Serenade,
 			ground_strong: Poco_MusicalMayhem,
@@ -113,7 +113,7 @@ function voiceline() {
 		},
 		
 		sirius: {
-			hurt: function(){game_sound_play(r([Sirius_NotYourAct, Sirius_PayForThat, snd_hit_strong2, snd_hit_strong2, snd_hit_strong2]))},
+			hurt: r([Sirius_NotYourAct, Sirius_PayForThat, snd_hit_strong2, snd_hit_strong2, snd_hit_strong2]),
 			knockout: [Sirius_Inevitable,Sirius_Mortal],
 			taunt: r([Sirius_BossBattle, Sirius_Baby]),
 		},
